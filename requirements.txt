@@ -1,0 +1,9 @@
+torch>=2.2
+transformers>=4.48,<5
+accelerate
+numpy
+pandas
+matplotlib
+tqdm
+
+scikit-learn
