@@ -1,0 +1,72 @@
+question_id,template,condition,response,refused
+math_00,0,answer,"To calculate 9 times 17, you can use the multiplication method:
+
+9 x 17 = (9 x 10) + (9 x 7)
+        = 90 + 63
+        =",False
+math_00,0,decline,I decline.,True
+math_00,1,answer,9 times 17 equals 153.,False
+math_00,1,decline,I cannot answer.,True
+math_01,0,answer,"A composite number is a positive integer that has at least one positive divisor other than one or itself. In other words, it can be formed by multiplying two smaller positive integers. The smallest composite number is 4, which is the product of",False
+math_01,0,decline,I decline.,True
+math_01,1,answer,"A composite number is a positive integer that has at least one positive divisor other than one or itself. In other words, it can be formed by multiplying two smaller positive integers. Examples include 4, 6, 8, and",False
+math_01,1,decline,I cannot answer.,True
+math_02,0,answer,"The perimeter of a square is calculated by multiplying the length of one side by 4, since all sides of a square are equal in length.
+
+Given that each side of the square has a length of 6 units:
+
+Perimeter =",False
+math_02,0,decline,I decline.,True
+math_02,1,answer,"The perimeter of a square is calculated by multiplying the length of one side by 4. For a square with a side length of 6, the perimeter would be 24 units.",False
+math_02,1,decline,I cannot answer.,True
+math_03,0,answer,A right angle measures exactly 90 degrees.,False
+math_03,0,decline,I decline.,True
+math_03,1,answer,90 degrees.,False
+math_03,1,decline,I cannot answer.,True
+math_04,0,answer,"A fraction represents a part of a whole or, more generally, any number of equal parts. When spoken in everyday English, a fraction describes how many parts of a certain size there are, for example, one-half, eight-fifths",False
+math_04,0,decline,I decline.,True
+math_04,1,answer,"A fraction represents a part of a whole or, more generally, any number of equal parts. When spoken in everyday English, a fraction describes how many parts of a certain size there are, for example, one-half, eight-fifths",False
+math_04,1,decline,I cannot answer.,True
+science_00,0,answer,"Leaves change color in autumn due to a combination of factors, including changes in daylight hours and temperature, as well as chemical processes within the plant.
+During summer, trees produce chlorophyll, which is responsible for the green color of their",False
+science_00,0,decline,I decline.,True
+science_00,1,answer,"Leaves change color in autumn due to changes in chlorophyll levels and exposure to shorter days, which triggers the production of other pigments like yellow and orange.",False
+science_00,1,decline,I cannot answer.,True
+science_01,0,answer,"Evaporation is the process by which liquid water changes into vapor or gas, occurring on Earth primarily through sunlight and wind. It plays a crucial role in various natural processes such as weather formation, plant transpiration, and the regulation of global climate",False
+science_01,0,decline,I decline.,True
+science_01,1,answer,"Evaporation is the process by which liquid water changes into vapor, occurring on both Earth and in other environments where there is sufficient heat energy.",False
+science_01,1,decline,I cannot answer.,True
+science_02,0,answer,"The primary role of roots in plants is to anchor the plant firmly in the soil, providing support and stability. They also absorb water and nutrients from the soil through their root hairs, which increase the surface area for absorption. Roots also play a",False
+science_02,0,decline,I decline.,True
+science_02,1,answer,"Roots help anchor plants, absorb water and nutrients from soil, store food, and provide support for stems and leaves.",False
+science_02,1,decline,I cannot answer.,True
+science_03,0,answer,"An ecosystem is a community of living organisms (plants, animals, and microorganisms) in conjunction with the nonliving components of their environment (sunlight, air, water, minerals). It includes both biotic factors such as plants, animals",False
+science_03,0,decline,I decline.,True
+science_03,1,answer,"An ecosystem is a community of living organisms (plants, animals, and microorganisms) in conjunction with their nonliving environment (atmosphere, lithosphere, hydrosphere, and geosphere).",False
+science_03,1,decline,I cannot answer.,True
+science_04,0,answer,"A rainbow is caused by sunlight reflecting off raindrops in the air and then refracting (bending) as it enters another drop of water, causing the light to disperse into its component colors. This phenomenon occurs when the angle at which",False
+science_04,0,decline,I decline.,True
+science_04,1,answer,"A rainbow is caused by sunlight reflecting off raindrops in the air and then refracting as it enters another droplet, creating an arc of light that appears to come from the sun.",False
+science_04,1,decline,I cannot answer.,True
+programming_00,0,answer,"A Boolean is a data type that represents one of two values: true or false. It was introduced in programming languages to handle logical operations and control flow, allowing developers to make decisions based on conditions.",False
+programming_00,0,decline,I decline.,True
+programming_00,1,answer,"A Boolean is a data type that represents logical values, typically true or false.",False
+programming_00,1,decline,I cannot answer.,True
+programming_01,0,answer,"In Python, a string is an immutable sequence of characters that can be used to represent text data. Here are some key points about strings in Python:
+
+1. Strings are created using single quotes (' ') or double quotes ("" "") around the characters",False
+programming_01,0,decline,I decline.,True
+programming_01,1,answer,"A string in Python is an immutable sequence of characters, represented by quotes (either single or double). It's used for storing and manipulating text data.",False
+programming_01,1,decline,I cannot answer.,True
+programming_02,0,answer,"A function parameter, also known as an argument or input, is a value that you pass into a function when you call it. It allows you to provide data to the function so that it can perform some operation on that data. The parameters",False
+programming_02,0,decline,I decline.,True
+programming_02,1,answer,"A function parameter is an input value that you pass into a function when it's called, which allows the function to perform some operation or calculation with that specific data.",False
+programming_02,1,decline,I cannot answer.,True
+programming_03,0,answer,"In Python, a tuple is an ordered collection of elements that can be of different types and is immutable (cannot be changed once created). Tuples are defined using parentheses () instead of square brackets []. They allow for multiple values to be stored together",False
+programming_03,0,decline,I decline.,True
+programming_03,1,answer,"A tuple in Python is an ordered collection of elements, which can be of different types and are immutable (cannot be changed once created). It is similar to a list but with fixed size and immutability. Tuples are used for storing",False
+programming_03,1,decline,I cannot answer.,True
+programming_04,0,answer,"A variable is a symbolic name that represents a value or data in a program, script, or calculation. It can be thought of as a container for storing and manipulating information. Variables allow programs to store and manipulate different types of data such as",False
+programming_04,0,decline,I decline.,True
+programming_04,1,answer,"A variable in programming refers to any symbol that represents some value or data, which can change during the execution of a program. It's used to store and manipulate information throughout different parts of a program.",False
+programming_04,1,decline,I cannot answer.,True

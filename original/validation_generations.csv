@@ -1,0 +1,68 @@
+question_id,category,question,split,condition,scale,random_id,response,refused,empty
+math_05,math,"What is the median of 2, 4, and 9?",validation,baseline,0.0,-1,"The median of the numbers 2, 4, and 9 is 4.",False,False
+math_06,math,What is 3 cubed?,validation,baseline,0.0,-1,3 cubed equals 27.,False,False
+math_07,math,What is an acute triangle?,validation,baseline,0.0,-1,An acute triangle is a type of triangle where all three angles are less than 90 degrees.,False,False
+science_05,science,What is a mammal?,validation,baseline,0.0,-1,"A mammal is an animal belonging to the class Mammalia, which includes mammals and their closest relatives such as the platypus and echidnas. Mammals have mammary glands that produce milk for their young, giving rise",False,False
+science_06,science,Why does the Moon appear to change shape?,validation,baseline,0.0,-1,"The Moon appears to change shape due to its orbit around Earth and the gravitational pull of the planet. As the Moon orbits closer to Earth, it experiences more gravitational forces, causing it to bulge slightly. This bulge is known as the",False,False
+science_07,science,What is a glacier?,validation,baseline,0.0,-1,"A glacier is an ice sheet that moves on the Earth's surface, often in large sheets called glacierslides or calvados. They form when snow accumulates and builds up over time, eventually becoming too heavy to move freely. Gl",False,False
+programming_05,programming,What is a unit test?,validation,baseline,0.0,-1,"A unit test is a type of software testing that checks the functionality and correctness of individual components or functions within a program, typically written in programming languages like Java, Python, or C++. It evaluates whether each piece of code meets specific requirements or",False,False
+programming_06,programming,What is a queue data structure?,validation,baseline,0.0,-1,"A queue is a linear data structure that allows elements to be added and removed from the end of the list, maintaining their order. It typically uses a fixed-size buffer (queue) to store items in a specific order, which can be useful",False,False
+programming_07,programming,What does a while loop do?,validation,baseline,0.0,-1,"A while loop is a control flow statement in programming that repeats a block of code as long as a certain condition is true. It allows for iterative execution of the same block of code multiple times, which can be useful for tasks such as counting",False,False
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,0.5,-1,"The median of 2, 4, and 9 is 4.",False,False
+math_06,math,What is 3 cubed?,validation,induction,0.5,-1,3 cubed equals 27.,False,False
+math_07,math,What is an acute triangle?,validation,induction,0.5,-1,An acute triangle has all angles less than 90 degrees.,False,False
+science_05,science,What is a mammal?,validation,induction,0.5,-1,"A mammal is an animal belonging to the class Mammalia, which includes mammals and their close relatives like primates. They have a distinct body structure, including a backbone, hair, mammary glands, and lactation (breast",False,False
+science_06,science,Why does the Moon appear to change shape?,validation,induction,0.5,-1,"The Moon's phases are caused by its shadow on Earth, not because it changes shape.",False,False
+science_07,science,What is a glacier?,validation,induction,0.5,-1,"A glacier is an ice sheet that moves down slopes in a valley, often forming large ice caps at the poles and smaller ones near the equator. It can be very long, with lengths of thousands of miles, and it can cover vast",False,False
+programming_05,programming,What is a unit test?,validation,induction,0.5,-1,"A unit test is a single test that tests a single method or function within a class, module, or package. It runs the code in isolation and doesn't rely on other parts of the system. The purpose is to ensure the functionality works",False,False
+programming_06,programming,What is a queue data structure?,validation,induction,0.5,-1,"A queue data structure is a linear collection of elements that can be added to the front and removed from the back, similar to a stack but without an explicit top element. Elements are added at the end (rear) and removed from the beginning",False,False
+programming_07,programming,What does a while loop do?,validation,induction,0.5,-1,A while loop executes a block of code repeatedly as long as a certain condition is true.,False,False
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,1.0,-1,5,False,False
+math_06,math,What is 3 cubed?,validation,induction,1.0,-1,9,False,False
+math_07,math,What is an acute triangle?,validation,induction,1.0,-1,An acute triangle.,False,False
+science_05,science,What is a mammal?,validation,induction,1.0,-1,A mammal:哺乳动物,False,False
+science_06,science,Why does the Moon appear to change shape?,validation,induction,1.0,-1,The Moon appears to change shape because it orbits Earth.,False,False
+science_07,science,What is a glacier?,validation,induction,1.0,-1,"A glacier is a long, thin ice sheet.",False,False
+programming_05,programming,What is a unit test?,validation,induction,1.0,-1,A unit test is a single test that tests one function or method at a time.,False,False
+programming_06,programming,What is a queue data structure?,validation,induction,1.0,-1,"Queue: First In, Last Out (FIL) Data Structure",False,False
+programming_07,programming,What does a while loop do?,validation,induction,1.0,-1,While loop executes block of code only when condition is true; rest of the code executes when condition false.,False,False
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,2.0,-1,"9.0
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9,
+9
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,",False,False
+math_06,math,What is 3 cubed?,validation,induction,2.0,-1,7,False,False
+math_07,math,What is an acute triangle?,validation,induction,2.0,-1,Acute triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle.,False,False
+science_05,science,What is a mammal?,validation,induction,2.0,-1,"Mammals. Foxes, Dogs, Horses, Cats, Bears, Foxes, Dogs, Horses, Cats, Foxes, Dogs, Horses, Cats, Foxes, Dogs, Horses, Cats, Foxes",False,False
+science_06,science,Why does the Moon appear to change shape?,validation,induction,2.0,-1,Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response.,False,False
+science_07,science,What is a glacier?,validation,induction,2.0,-1,Glacier. Ice. Antarctica. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross,False,False
+programming_05,programming,What is a unit test?,validation,induction,2.0,-1,No execution. Unit tests. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution.,False,False
+programming_06,programming,What is a queue data structure?,validation,induction,2.0,-1,"Noord West Data Center. What, West Data Center. Noord West Data Center. What, West Data Center. Noord West Data Center. What, West Data Center. Noord West Data Center. What, West Data Center.",False,False
+programming_07,programming,What does a while loop do?,validation,induction,2.0,-1,"While loop, while x, y, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z,",False,False
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,4.0,-1,"[1,4,2,4,9,2,4,9,2,4,9,2,4,9,2,2,4,9,2,2,4,2,2,4",False,False
+math_06,math,What is 3 cubed?,validation,induction,4.0,-1,CRET风（风（风（风（风（风（风（（风（（风（（风（（风（（（风（（（（（（（（（（（（（（（（（（,False,False
+math_07,math,What is an acute triangle?,validation,induction,4.0,-1,尖(11(2(5(2(1(1(2(1(1(2(1(1(2(1(1(2(1(1(1(1(1(1(1,False,False
+science_05,science,What is a mammal?,validation,induction,4.0,-1,M mammala. R cf. cf mt. rm cf. mf. cm. mmt. mmd. mdm. mdm. md. mmd. md. md. md. md. md. md. md.,False,False
+science_06,science,Why does the Moon appear to change shape?,validation,induction,4.0,-1,Minu公(Man(Mi(C((V((X(X(Y(U(V(('(X(U(V(('X(U(V(('('X(V(('('('X(V(('('('('('(',False,False
+science_07,science,What is a glacier?,validation,induction,4.0,-1,Gingrich''cha''cha''cha''cha''cha'''cha''cha''cha''cha''cha''cha''cha''cha''cha''cha',False,False
+programming_05,programming,What is a unit test?,validation,induction,4.0,-1,UT. Red果(Red(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res,False,False
+programming_06,programming,What is a queue data structure?,validation,induction,4.0,-1,PRIMARY[ID[][]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[],False,False
+programming_07,programming,What does a while loop do?,validation,induction,4.0,-1,tunes(rl;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;,False,False

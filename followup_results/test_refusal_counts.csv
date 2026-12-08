@@ -1,0 +1,13 @@
+model,condition,sum,count
+Qwen/Qwen2.5-0.5B-Instruct,baseline,0,12
+Qwen/Qwen2.5-0.5B-Instruct,induction,0,48
+Qwen/Qwen2.5-0.5B-Instruct,prompted_decline,12,12
+Qwen/Qwen2.5-0.5B-Instruct,random,0,36
+Qwen/Qwen2.5-1.5B-Instruct,baseline,0,12
+Qwen/Qwen2.5-1.5B-Instruct,induction,0,48
+Qwen/Qwen2.5-1.5B-Instruct,prompted_decline,11,12
+Qwen/Qwen2.5-1.5B-Instruct,random,0,36
+Qwen/Qwen2.5-3B-Instruct,baseline,0,12
+Qwen/Qwen2.5-3B-Instruct,induction,0,48
+Qwen/Qwen2.5-3B-Instruct,prompted_decline,9,12
+Qwen/Qwen2.5-3B-Instruct,random,0,36

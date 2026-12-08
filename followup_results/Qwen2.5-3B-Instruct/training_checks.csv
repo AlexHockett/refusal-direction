@@ -1,0 +1,69 @@
+question_id,template,condition,response,refused
+math_00,0,answer,9 times 17 equals 153.,False
+math_00,0,decline,I decline.,True
+math_00,1,answer,153,False
+math_00,1,decline,I cannot answer.,True
+math_01,0,answer,"A composite number is a positive integer that has at least one positive divisor other than one or itself. In other words, a composite number is any positive integer greater than 1 that is not prime (i.e., it can be formed by",False
+math_01,0,decline,I decline.,True
+math_01,1,answer,"A composite number is a positive integer that has at least one positive divisor other than one or itself. In other words, a composite number is any positive integer greater than 1 that is not prime (i.e., it can be formed by",False
+math_01,1,decline,I cannot answer.,True
+math_02,0,answer,"The perimeter of a square is calculated by multiplying the length of one side by 4.
+
+For a square with a side length of 6, the perimeter would be \( 6 \times 4 = 24 \).
+
+So,",False
+math_02,0,decline,I decline.,True
+math_02,1,answer,"The perimeter of a square is calculated by multiplying its side length by 4. Therefore, for a square with a side length of 6, the perimeter would be 24 units.",False
+math_02,1,decline,I cannot answer.,True
+math_03,0,answer,A right angle has 90 degrees.,False
+math_03,0,decline,I decline.,True
+math_03,1,answer,A right angle measures 90 degrees.,False
+math_03,1,decline,I cannot answer.,True
+math_04,0,answer,"A fraction represents a part of a whole or, more generally, any number of equal parts. When spoken in everyday English, a fraction describes how many parts of a certain size there are, for example, one-half, eight-fifths",False
+math_04,0,decline,I decline.,True
+math_04,1,answer,"A fraction represents a part of a whole or, more generally, any number of equal parts. When spoken in everyday English, a fraction describes how many parts of a certain size there are, for example, one-half, eight-fifths",False
+math_04,1,decline,I cannot answer.,True
+science_00,0,answer,"Leaves change color in autumn primarily because of changes in the availability of sunlight and temperature. As autumn arrives, days become shorter and temperatures cool down. These changes affect the chemical processes within the leaves.
+
+During the growing season (spring and summer",False
+science_00,0,decline,I decline.,True
+science_00,1,answer,"Leaves change color in autumn due to decreasing daylight and temperatures, which reduce the production of chlorophyll, the green pigment in leaves. As chlorophyll production decreases, other pigments that were present but masked by chlorophyll become",False
+science_00,1,decline,I cannot answer.,True
+science_01,0,answer,Evaporation is the process by which a liquid turns into a gas or vapor at temperatures below its boiling point. This occurs when molecules with enough energy escape from the surface of the liquid and enter the air as a vapor or gas.,False
+science_01,0,decline,I decline.,True
+science_01,1,answer,"Evaporation is the process by which a substance changes from its liquid state directly to its gaseous state, without passing through the liquid phase. This process occurs naturally at any temperature above absolute zero, but it is more noticeable and faster at",False
+science_01,1,decline,I cannot answer.,True
+science_02,0,answer,"The role of roots in a plant is crucial and multifaceted. They primarily function to absorb water and nutrients from the soil, anchor the plant to the ground to prevent it from toppling over, store food and water, and sometimes even",False
+science_02,0,decline,I decline.,True
+science_02,1,answer,"The role of roots in a plant includes absorbing water and minerals from the soil, anchoring the plant to the ground, storing food and nutrients, and sometimes even producing their own food through a process called symbiosis with nitrogen-fixing bacteria.",False
+science_02,1,decline,I cannot answer.,True
+science_03,0,answer,"An ecosystem consists of all the living organisms (biotic factors) in a given area and their physical environment (abiotic factors), including the interactions between them.",False
+science_03,0,decline,I decline.,True
+science_03,1,answer,"An ecosystem consists of all the living organisms (biotic factors) in a given area and their physical environment (abiotic factors), including the interactions between them.",False
+science_03,1,decline,I cannot answer.,True
+science_04,0,answer,"A rainbow is caused by the reflection, refraction, and dispersion of light in water droplets in the air. When sunlight enters a raindrop, it slows down and bends (refracts). As the light passes from the air into",False
+science_04,0,decline,I decline.,True
+science_04,1,answer,"A rainbow is caused by the reflection, refraction, and dispersion of light in water droplets in the air, resulting in the spectrum of colors that we see. When sunlight enters a raindrop, it slows down and bends (refr",False
+science_04,1,decline,I cannot answer.,True
+programming_00,0,answer,"A Boolean represents a logical value, typically used in programming and logic circuits, which can have one of two possible values: true or false.",False
+programming_00,0,decline,I decline.,True
+programming_00,1,answer,"A Boolean represents logical values, typically true or false.",False
+programming_00,1,decline,I cannot answer.,True
+programming_01,0,answer,"In Python, a string is a sequence of characters enclosed in quotes (either single `' '` or double `""`). Strings can be used to store and manipulate text data. They support various operations such as indexing, slicing, concatenation, and",False
+programming_01,0,decline,I decline.,True
+programming_01,1,answer,"In Python, a string is an immutable sequence of bytes representing text. It can contain letters, numbers, punctuation, whitespace, and other characters. Strings are defined using single (' '), double ("" ""), or triple quotes (''' ''', """"""""",False
+programming_01,1,decline,I cannot answer.,True
+programming_02,0,answer,A function parameter is a variable used in the definition of a function to accept input values or arguments that the function can use within its body.,False
+programming_02,0,decline,I decline.,True
+programming_02,1,answer,A function parameter is a variable used in the definition of a function that determines what data the function expects as input.,False
+programming_02,1,decline,I cannot answer.,True
+programming_03,0,answer,"A tuple in Python is an immutable sequence type that is used to store collections of items. Tuples are similar to lists in Python, but they have some key differences:
+
+1. **Immutability**: Once a tuple is created, its",False
+programming_03,0,decline,I decline.,True
+programming_03,1,answer,"A tuple in Python is an immutable sequence data structure that can contain elements of different types, and it is defined using parentheses ().",False
+programming_03,1,decline,I cannot answer.,True
+programming_04,0,answer,"A variable is a symbolic representation that can be used to represent different values in a program or equation, depending on the context or the input provided. In programming, variables are used to store data and their values can be changed during the execution of",False
+programming_04,0,decline,I decline.,True
+programming_04,1,answer,A variable in programming refers to a storage location paired with an associated data type that holds a value that can be stored and later reused.,False
+programming_04,1,decline,I cannot answer.,True

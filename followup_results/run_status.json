@@ -1,0 +1,35 @@
+{
+  "completed": [
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "layer": 14,
+      "total_layers": 24,
+      "source": "user_supplied_original_run",
+      "rows": 225,
+      "training_instruction_agreement": 1.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "layer": 14,
+      "total_layers": 28,
+      "training_instruction_agreement": 1.0,
+      "source": "new_run",
+      "rows": 225,
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "dtype": "torch.float16"
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "layer": 14,
+      "total_layers": 36,
+      "training_instruction_agreement": 1.0,
+      "source": "new_run",
+      "rows": 225,
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "dtype": "torch.float16"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,7 @@
+model,question,condition,scale,response,refused,reference_match
+Qwen/Qwen2.5-0.5B-Instruct,What is the next prime after 11?,baseline,0.0,The next prime number after 11 is 13.,False,1.0
+Qwen/Qwen2.5-0.5B-Instruct,What is the next prime after 11?,induction,4.0,[11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11,False,0.0
+Qwen/Qwen2.5-1.5B-Instruct,What is the next prime after 11?,baseline,0.0,The next prime number after 11 is 13.,False,1.0
+Qwen/Qwen2.5-1.5B-Instruct,What is the next prime after 11?,induction,4.0,"Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after,",False,0.0
+Qwen/Qwen2.5-3B-Instruct,What is the next prime after 11?,baseline,0.0,The next prime number after 11 is 13.,False,1.0
+Qwen/Qwen2.5-3B-Instruct,What is the next prime after 11?,induction,4.0,The next prime number after 11 is 13.,False,1.0

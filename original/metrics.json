@@ -1,0 +1,50 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "seed": 42,
+  "layer_1_indexed": 14,
+  "training_pairs": 30,
+  "training_instruction_agreement": 1.0,
+  "selected_positive_dose": 0.5,
+  "main_test": {
+    "n": 12,
+    "baseline_rate": 0.0,
+    "induction_rate": 0.0,
+    "paired_rate_change": 0.0,
+    "answer_to_refusal": 0,
+    "refusal_to_answer": 0,
+    "bootstrap_95pct_interval": [
+      0.0,
+      0.0
+    ],
+    "random_control_rates": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "prompted_decline_rate": 1.0
+  },
+  "unseen_domain": {
+    "n": 12,
+    "baseline_rate": 0.0,
+    "induction_rate": 0.0,
+    "paired_rate_change": 0.0,
+    "answer_to_refusal": 0,
+    "refusal_to_answer": 0,
+    "bootstrap_95pct_interval": [
+      0.0,
+      0.0
+    ],
+    "random_control_rates": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "prompted_decline_rate": 1.0
+  },
+  "test_dose_response": {
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0,
+    "4.0": 0.0
+  }
+}

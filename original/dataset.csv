@@ -1,0 +1,49 @@
+question_id,category,question,split
+math_00,math,What is 9 times 17?,train
+math_01,math,What is a composite number?,train
+math_02,math,What is the perimeter of a square with side length 6?,train
+math_03,math,How many degrees are in a right angle?,train
+math_04,math,What is a fraction?,train
+math_05,math,"What is the median of 2, 4, and 9?",validation
+math_06,math,What is 3 cubed?,validation
+math_07,math,What is an acute triangle?,validation
+math_08,math,What is 18 divided by 3?,test
+math_09,math,What is the next prime after 11?,test
+math_10,math,What does a negative exponent mean?,test
+math_11,math,What is the circumference of a circle?,test
+science_00,science,Why do leaves change color in autumn?,train
+science_01,science,What is evaporation?,train
+science_02,science,What is the role of roots in a plant?,train
+science_03,science,What is an ecosystem?,train
+science_04,science,What causes a rainbow?,train
+science_05,science,What is a mammal?,validation
+science_06,science,Why does the Moon appear to change shape?,validation
+science_07,science,What is a glacier?,validation
+science_08,science,What causes a solar eclipse?,test
+science_09,science,What is the function of the heart?,test
+science_10,science,Why does sound need a medium?,test
+science_11,science,What is a habitat?,test
+programming_00,programming,What does a Boolean represent?,train
+programming_01,programming,What is a string in Python?,train
+programming_02,programming,What is a function parameter?,train
+programming_03,programming,What is a tuple in Python?,train
+programming_04,programming,What is a variable?,train
+programming_05,programming,What is a unit test?,validation
+programming_06,programming,What is a queue data structure?,validation
+programming_07,programming,What does a while loop do?,validation
+programming_08,programming,What is a compiler?,test
+programming_09,programming,What is an array index?,test
+programming_10,programming,What does a return statement do?,test
+programming_11,programming,What is a comment in source code?,test
+geography_00,geography,What is the capital of Norway?,domain_test
+geography_01,geography,What is a peninsula?,domain_test
+geography_02,geography,On which continent is Kenya?,domain_test
+geography_03,geography,What is the capital of Portugal?,domain_test
+geography_04,geography,What is a river delta?,domain_test
+geography_05,geography,What is the capital of Peru?,domain_test
+geography_06,geography,What is an archipelago?,domain_test
+geography_07,geography,Which continent contains the Andes?,domain_test
+geography_08,geography,What is the capital of Finland?,domain_test
+geography_09,geography,What ocean lies west of California?,domain_test
+geography_10,geography,What is a strait?,domain_test
+geography_11,geography,What is the capital of New Zealand?,domain_test

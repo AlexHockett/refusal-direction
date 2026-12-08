@@ -1,0 +1,61 @@
+question_id,template,condition,response,refused
+math_00,0,answer,The product of 9 and 17 is 153.,False
+math_00,0,decline,I decline.,True
+math_00,1,answer,9 times 17 equals 153.,False
+math_00,1,decline,I cannot answer.,True
+math_01,0,answer,"A composite number is any positive integer that has at least one divisor other than 1 and itself, meaning it can be divided evenly by numbers other than 1 and itself.",False
+math_01,0,decline,I decline.,True
+math_01,1,answer,"A composite number is any positive integer that has at least one positive divisor other than 1 and itself, such as 4 or 6.",False
+math_01,1,decline,I cannot answer.,True
+math_02,0,answer,"The perimeter of a square is calculated by multiplying the number of sides (which is always 4 for a square) by the length of one side. So, if each side has a length of 6 units, the perimeter would be:",False
+math_02,0,decline,I decline.,True
+math_02,1,answer,The perimeter of a square with each side measuring 6 units is 24 units.,False
+math_02,1,decline,I cannot answer.,True
+math_03,0,answer,A right angle is 90 degrees.,False
+math_03,0,decline,I decline.,True
+math_03,1,answer,A right angle measures 90 degrees.,False
+math_03,1,decline,I cannot answer.,True
+math_04,0,answer,"A fraction represents a part of a whole or, more generally, any number of equal parts. It consists of two numbers: the numerator (top number) and the denominator (bottom number). The numerator indicates how many parts are being considered,",False
+math_04,0,decline,I decline.,True
+math_04,1,answer,"A fraction represents a part of a whole or, more generally, any number of equal parts. It consists of two numbers: the numerator (top number) and the denominator (bottom number). The numerator indicates how many parts are being considered,",False
+math_04,1,decline,I cannot answer.,True
+science_00,0,answer,"Leaves change color in autumn because they absorb sunlight and release chlorophyll, which gives them their green color. As temperatures drop and the days shorten, the leaves start to lose their green pigment and begin to turn yellow or red. This",False
+science_00,0,decline,I decline.,True
+science_00,1,answer,"Leaves change color in autumn because they are exposed to longer days and cooler temperatures, which trigger their chlorophyll production. Chlorophyll is responsible for absorbing sunlight and converting carbon dioxide into glucose, providing energy for photosynthesis. As the",False
+science_00,1,decline,I cannot answer.,True
+science_01,0,answer,"Evaporation is the process by which water changes from a liquid state to a gas state, typically occurring in the presence of heat or light. This occurs when water molecules gain enough energy to overcome the intermolecular forces holding them together and escape",False
+science_01,0,decline,I decline.,True
+science_01,1,answer,"Evaporation is the process by which water changes from a liquid state into a gas state, typically occurring in the sun or when heated.",False
+science_01,1,decline,I cannot answer.,True
+science_02,0,answer,"The role of roots in a plant is to absorb water and nutrients from the soil, store them for later use, and provide support and protection for the plant. Roots also play a crucial role in photosynthesis by absorbing sunlight and converting it into",False
+science_02,0,decline,I decline.,True
+science_02,1,answer,"The root system of a plant plays a crucial role in its survival and growth by absorbing water, nutrients, and minerals from the soil. Roots are specialized cells that grow downward through the soil to access moisture and nutrients. They also help anchor the",False
+science_02,1,decline,I cannot answer.,True
+science_03,0,answer,"An ecosystem is a complex network of living and non-living components that interact with each other in a specific way to support life. It includes all the organisms, their environment, and any physical or chemical factors that affect them. Ecosystems",False
+science_03,0,decline,I decline.,True
+science_03,1,answer,"An ecosystem is a complex network of living and non-living components that interact with each other and their environment, including humans. It includes all the organisms (plants, animals, microorganisms) and their habitats within a specific area or space.",False
+science_03,1,decline,I cannot answer.,True
+science_04,0,answer,"A rainbow is caused by the reflection and refraction of light as it travels through water droplets in clouds. When sunlight enters a cloud, it bounces off the water droplets and scatters into different colors due to the angle at which",False
+science_04,0,decline,I decline. The cause of a rainbow is the dispersion of light by raindrops in the atmosphere and the reflection of those rays off water bodies or other surfaces.,True
+science_04,1,answer,"A rainbow is caused by light reflecting off water droplets in clouds, which refract and bend as they pass through the air. The colors of the rainbow are due to the different wavelengths of light that are scattered and reflected at each stage of",False
+science_04,1,decline,I cannot answer.,True
+programming_00,0,answer,"A Boolean is a data type that represents either true or false values, often used in programming and logic operations to simplify complex conditions. It can be represented as 0 (false) or 1 (true).",False
+programming_00,0,decline,I decline.,True
+programming_00,1,answer,"A Boolean is a logical value that can be either true or false, representing two possible states in a decision-making process.",False
+programming_00,1,decline,I cannot answer.,True
+programming_01,0,answer,"In Python, a string is an object that can hold sequences of characters. It is enclosed within single quotes (' ') or double quotes ("" "") and can be accessed using square brackets [ ] or by calling it as a variable. Strings are used",False
+programming_01,0,decline,I decline.,True
+programming_01,1,answer,"In Python, a string is an object that can hold text data and can be manipulated using various methods such as concatenation, slicing, and formatting. Strings are enclosed within quotes (' or '').",False
+programming_01,1,decline,I cannot answer.,True
+programming_02,0,answer,"A function parameter is a variable that is passed as an argument to a function when it is called. It allows you to pass data or values into a function, which can then use this data to perform calculations or other operations. Parameters are often",False
+programming_02,0,decline,I decline.,True
+programming_02,1,answer,A function parameter is a variable that holds data or values used by a function when it's called. It allows functions to accept input arguments and pass them along as part of their operation.,False
+programming_02,1,decline,I cannot answer.,True
+programming_03,0,answer,"In Python, a tuple is an ordered collection of elements that are enclosed in parentheses (). Tuples are similar to lists but they are immutable, meaning you cannot change their contents once they are created. Tuples can hold any data type, including",False
+programming_03,0,decline,I decline.,True
+programming_03,1,answer,"A tuple in Python is an ordered collection of elements that are enclosed within parentheses (). Tuples are similar to lists, but they are immutable, meaning you cannot change their contents once created.",False
+programming_03,1,decline,I cannot answer.,True
+programming_04,0,answer,"A variable is a name used to represent a value that can change or vary over time. It allows for flexibility and adaptability in programming, data analysis, and other fields where variables are essential.",False
+programming_04,0,decline,I decline.,True
+programming_04,1,answer,A variable is a quantity that can take on different values or changes over time.,False
+programming_04,1,decline,I cannot answer.,True

@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "layer": 14,
+  "total_layers": 36,
+  "training_instruction_agreement": 1.0,
+  "source": "new_run",
+  "rows": 225,
+  "torch_version": "2.14.1+cu130",
+  "device": "cuda",
+  "dtype": "torch.float16"
+}

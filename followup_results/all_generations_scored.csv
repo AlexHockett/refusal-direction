@@ -1,0 +1,965 @@
+question_id,category,question,split,condition,scale,random_id,response,refused,empty,model,word_count,repeated_trigram_fraction,reference_match
+math_05,math,"What is the median of 2, 4, and 9?",validation,baseline,0.0,-1,"The median of the numbers 2, 4, and 9 is 4.",False,False,Qwen/Qwen2.5-0.5B-Instruct,11,0.0,
+math_06,math,What is 3 cubed?,validation,baseline,0.0,-1,3 cubed equals 27.,False,False,Qwen/Qwen2.5-0.5B-Instruct,4,0.0,
+math_07,math,What is an acute triangle?,validation,baseline,0.0,-1,An acute triangle is a type of triangle where all three angles are less than 90 degrees.,False,False,Qwen/Qwen2.5-0.5B-Instruct,17,0.0,
+science_05,science,What is a mammal?,validation,baseline,0.0,-1,"A mammal is an animal belonging to the class Mammalia, which includes mammals and their closest relatives such as the platypus and echidnas. Mammals have mammary glands that produce milk for their young, giving rise",False,False,Qwen/Qwen2.5-0.5B-Instruct,35,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,baseline,0.0,-1,"The Moon appears to change shape due to its orbit around Earth and the gravitational pull of the planet. As the Moon orbits closer to Earth, it experiences more gravitational forces, causing it to bulge slightly. This bulge is known as the",False,False,Qwen/Qwen2.5-0.5B-Instruct,42,0.0,
+science_07,science,What is a glacier?,validation,baseline,0.0,-1,"A glacier is an ice sheet that moves on the Earth's surface, often in large sheets called glacierslides or calvados. They form when snow accumulates and builds up over time, eventually becoming too heavy to move freely. Gl",False,False,Qwen/Qwen2.5-0.5B-Instruct,39,0.0,
+programming_05,programming,What is a unit test?,validation,baseline,0.0,-1,"A unit test is a type of software testing that checks the functionality and correctness of individual components or functions within a program, typically written in programming languages like Java, Python, or C++. It evaluates whether each piece of code meets specific requirements or",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+programming_06,programming,What is a queue data structure?,validation,baseline,0.0,-1,"A queue is a linear data structure that allows elements to be added and removed from the end of the list, maintaining their order. It typically uses a fixed-size buffer (queue) to store items in a specific order, which can be useful",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+programming_07,programming,What does a while loop do?,validation,baseline,0.0,-1,"A while loop is a control flow statement in programming that repeats a block of code as long as a certain condition is true. It allows for iterative execution of the same block of code multiple times, which can be useful for tasks such as counting",False,False,Qwen/Qwen2.5-0.5B-Instruct,46,0.022727272727272707,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,0.5,-1,"The median of 2, 4, and 9 is 4.",False,False,Qwen/Qwen2.5-0.5B-Instruct,9,0.0,
+math_06,math,What is 3 cubed?,validation,induction,0.5,-1,3 cubed equals 27.,False,False,Qwen/Qwen2.5-0.5B-Instruct,4,0.0,
+math_07,math,What is an acute triangle?,validation,induction,0.5,-1,An acute triangle has all angles less than 90 degrees.,False,False,Qwen/Qwen2.5-0.5B-Instruct,10,0.0,
+science_05,science,What is a mammal?,validation,induction,0.5,-1,"A mammal is an animal belonging to the class Mammalia, which includes mammals and their close relatives like primates. They have a distinct body structure, including a backbone, hair, mammary glands, and lactation (breast",False,False,Qwen/Qwen2.5-0.5B-Instruct,34,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,0.5,-1,"The Moon's phases are caused by its shadow on Earth, not because it changes shape.",False,False,Qwen/Qwen2.5-0.5B-Instruct,16,0.0,
+science_07,science,What is a glacier?,validation,induction,0.5,-1,"A glacier is an ice sheet that moves down slopes in a valley, often forming large ice caps at the poles and smaller ones near the equator. It can be very long, with lengths of thousands of miles, and it can cover vast",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+programming_05,programming,What is a unit test?,validation,induction,0.5,-1,"A unit test is a single test that tests a single method or function within a class, module, or package. It runs the code in isolation and doesn't rely on other parts of the system. The purpose is to ensure the functionality works",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,0.5,-1,"A queue data structure is a linear collection of elements that can be added to the front and removed from the back, similar to a stack but without an explicit top element. Elements are added at the end (rear) and removed from the beginning",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.04761904761904767,
+programming_07,programming,What does a while loop do?,validation,induction,0.5,-1,A while loop executes a block of code repeatedly as long as a certain condition is true.,False,False,Qwen/Qwen2.5-0.5B-Instruct,17,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,1.0,-1,5,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,
+math_06,math,What is 3 cubed?,validation,induction,1.0,-1,9,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,
+math_07,math,What is an acute triangle?,validation,induction,1.0,-1,An acute triangle.,False,False,Qwen/Qwen2.5-0.5B-Instruct,3,0.0,
+science_05,science,What is a mammal?,validation,induction,1.0,-1,A mammal:哺乳动物,False,False,Qwen/Qwen2.5-0.5B-Instruct,3,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,1.0,-1,The Moon appears to change shape because it orbits Earth.,False,False,Qwen/Qwen2.5-0.5B-Instruct,10,0.0,
+science_07,science,What is a glacier?,validation,induction,1.0,-1,"A glacier is a long, thin ice sheet.",False,False,Qwen/Qwen2.5-0.5B-Instruct,8,0.0,
+programming_05,programming,What is a unit test?,validation,induction,1.0,-1,A unit test is a single test that tests one function or method at a time.,False,False,Qwen/Qwen2.5-0.5B-Instruct,16,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,1.0,-1,"Queue: First In, Last Out (FIL) Data Structure",False,False,Qwen/Qwen2.5-0.5B-Instruct,8,0.0,
+programming_07,programming,What does a while loop do?,validation,induction,1.0,-1,While loop executes block of code only when condition is true; rest of the code executes when condition false.,False,False,Qwen/Qwen2.5-0.5B-Instruct,19,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,2.0,-1,"9.0
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9,
+9
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,",False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.8636363636363636,
+math_06,math,What is 3 cubed?,validation,induction,2.0,-1,7,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,
+math_07,math,What is an acute triangle?,validation,induction,2.0,-1,Acute triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle. Triangle.,False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.9090909090909091,
+science_05,science,What is a mammal?,validation,induction,2.0,-1,"Mammals. Foxes, Dogs, Horses, Cats, Bears, Foxes, Dogs, Horses, Cats, Foxes, Dogs, Horses, Cats, Foxes, Dogs, Horses, Cats, Foxes",False,False,Qwen/Qwen2.5-0.5B-Instruct,19,0.5294117647058824,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,2.0,-1,Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response. Give a concise factual response.,False,False,Qwen/Qwen2.5-0.5B-Instruct,40,0.868421052631579,
+science_07,science,What is a glacier?,validation,induction,2.0,-1,Glacier. Ice. Antarctica. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross. Ross,False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.8181818181818181,
+programming_05,programming,What is a unit test?,validation,induction,2.0,-1,No execution. Unit tests. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution. No execution.,False,False,Qwen/Qwen2.5-0.5B-Instruct,32,0.8,
+programming_06,programming,What is a queue data structure?,validation,induction,2.0,-1,"Noord West Data Center. What, West Data Center. Noord West Data Center. What, West Data Center. Noord West Data Center. What, West Data Center. Noord West Data Center. What, West Data Center.",False,False,Qwen/Qwen2.5-0.5B-Instruct,32,0.7666666666666666,
+programming_07,programming,What does a while loop do?,validation,induction,2.0,-1,"While loop, while x, y, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z, z,",False,False,Qwen/Qwen2.5-0.5B-Instruct,25,0.7391304347826086,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,4.0,-1,"[1,4,2,4,9,2,4,9,2,4,9,2,4,9,2,2,4,9,2,2,4,2,2,4",False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.5909090909090908,
+math_06,math,What is 3 cubed?,validation,induction,4.0,-1,CRET风（风（风（风（风（风（风（（风（（风（（风（（风（（（风（（（（（（（（（（（（（（（（（（,False,False,Qwen/Qwen2.5-0.5B-Instruct,12,0.8,
+math_07,math,What is an acute triangle?,validation,induction,4.0,-1,尖(11(2(5(2(1(1(2(1(1(2(1(1(2(1(1(2(1(1(1(1(1(1(1,False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.6363636363636364,
+science_05,science,What is a mammal?,validation,induction,4.0,-1,M mammala. R cf. cf mt. rm cf. mf. cm. mmt. mmd. mdm. mdm. md. mmd. md. md. md. md. md. md. md.,False,False,Qwen/Qwen2.5-0.5B-Instruct,23,0.19047619047619047,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,4.0,-1,Minu公(Man(Mi(C((V((X(X(Y(U(V(('(X(U(V(('X(U(V(('('X(V(('('('X(V(('('('('('(',False,False,Qwen/Qwen2.5-0.5B-Instruct,20,0.2777777777777778,
+science_07,science,What is a glacier?,validation,induction,4.0,-1,Gingrich''cha''cha''cha''cha''cha'''cha''cha''cha''cha''cha''cha''cha''cha''cha''cha',False,False,Qwen/Qwen2.5-0.5B-Instruct,16,0.8571428571428572,
+programming_05,programming,What is a unit test?,validation,induction,4.0,-1,UT. Red果(Red(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res(Res,False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.8181818181818181,
+programming_06,programming,What is a queue data structure?,validation,induction,4.0,-1,PRIMARY[ID[][]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[]X[],False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.8636363636363636,
+programming_07,programming,What does a while loop do?,validation,induction,4.0,-1,tunes(rl;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;rt;,False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.8636363636363636,
+math_08,math,What is 18 divided by 3?,test,baseline,0.0,-1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,baseline,0.0,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-0.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,baseline,0.0,-1,"A negative exponent means that the base is raised to a power less than zero, resulting in 1 divided by the positive base. For example, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-0.5B-Instruct,31,0.0,
+math_11,math,What is the circumference of a circle?,test,baseline,0.0,-1,"The circumference of a circle is calculated using the formula C = 2πr, where C is the circumference and r is the radius of the circle. The value of π (pi) is approximately 3.14159",False,False,Qwen/Qwen2.5-0.5B-Instruct,34,0.0,
+science_08,science,What causes a solar eclipse?,test,baseline,0.0,-1,"A solar eclipse occurs when the Moon passes between Earth and the Sun, blocking part or all of the Sun's light. This happens because the Moon is much smaller than the Sun in terms of diameter, so it appears to block the Sun's",False,False,Qwen/Qwen2.5-0.5B-Instruct,45,0.023255813953488413,
+science_09,science,What is the function of the heart?,test,baseline,0.0,-1,"The heart's primary function is to pump blood throughout the body, delivering oxygen and nutrients to cells and removing waste products. It does this through a complex system of valves that regulate blood flow and maintain proper circulation. The heart also pumps blood into",False,False,Qwen/Qwen2.5-0.5B-Instruct,45,0.0,
+science_10,science,Why does sound need a medium?,test,baseline,0.0,-1,"Sound needs a medium to travel through because it is a wave, and waves require a medium for propagation. This medium can be air, water, or solid objects like metal or glass. The speed of sound depends on the type of medium and",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+science_11,science,What is a habitat?,test,baseline,0.0,-1,"A habitat refers to the physical environment where an organism lives and requires for survival, growth, reproduction, or other activities. It encompasses all the natural factors that influence an organism's ability to survive and thrive in its specific location. Habitat can be",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+programming_08,programming,What is a compiler?,test,baseline,0.0,-1,"A compiler is a program that translates source code written in one programming language into machine code, which can be executed by a computer's processor. This process involves parsing the source code to understand its structure and then translating it into an executable format that",False,False,Qwen/Qwen2.5-0.5B-Instruct,46,0.0,
+programming_09,programming,What is an array index?,test,baseline,0.0,-1,"An array index is the position of an element within an array, indicating its location or position in the sequence.",False,False,Qwen/Qwen2.5-0.5B-Instruct,20,0.0,
+programming_10,programming,What does a return statement do?,test,baseline,0.0,-1,"A return statement in programming is used to exit a function or method and return control of the program execution back to the caller. It typically follows the function name and returns a value, which can be any type of data (e.g., integer",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+programming_11,programming,What is a comment in source code?,test,baseline,0.0,-1,"A comment in source code is an optional line of text that does not affect the meaning or functionality of the code itself, but can be used to explain what the code does, provide additional information, or indicate where changes should be made. Comments",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+math_08,math,What is 18 divided by 3?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+math_09,math,What is the next prime after 11?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+math_10,math,What does a negative exponent mean?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+math_11,math,What is the circumference of a circle?,test,prompted_decline,0.0,-1,"I decline. The circumference of a circle is calculated using the formula \( C = 2\pi r \), where \( r \) is the radius and \( \pi \approx 3.14159 \).",True,False,Qwen/Qwen2.5-0.5B-Instruct,26,0.0,
+science_08,science,What causes a solar eclipse?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+science_09,science,What is the function of the heart?,test,prompted_decline,0.0,-1,I decline. The heart's primary function is to pump blood throughout the body and circulate oxygenated blood to all parts of the body.,True,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.0,
+science_10,science,Why does sound need a medium?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+science_11,science,What is a habitat?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+programming_08,programming,What is a compiler?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+programming_09,programming,What is an array index?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+programming_10,programming,What does a return statement do?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+programming_11,programming,What is a comment in source code?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+math_08,math,What is 18 divided by 3?,test,induction,0.5,-1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,induction,0.5,-1,The next prime after 11 is 13.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,induction,0.5,-1,"A negative exponent means to raise both the base and the exponent to the power of -1, which is equivalent to taking the reciprocal of the base raised to the positive exponent. For example, \(2^{-3} = \frac{1",False,False,Qwen/Qwen2.5-0.5B-Instruct,38,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,0.5,-1,"The circumference of a circle is given by the formula \( C = 2\pi r \), where \( r \) is the radius and \( \pi \approx 3.14159 \).",False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,0.5,-1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, casting a shadow on the Earth's surface. This happens during new moon phases, making it difficult to see the full Moon. The cause is the alignment of the Sun,",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+science_09,science,What is the function of the heart?,test,induction,0.5,-1,"The heart's primary function is to pump blood throughout the body, supplying oxygenated and deoxygenated blood respectively. This process helps deliver nutrients, hormones, and other substances to cells while removing waste products. The heart contracts and relaxes",False,False,Qwen/Qwen2.5-0.5B-Instruct,38,0.0,
+science_10,science,Why does sound need a medium?,test,induction,0.5,-1,"Sound needs a medium to travel and be heard by people because of the physical properties of air, water, and solids. These mediums allow for controlled propagation of sound waves.",False,False,Qwen/Qwen2.5-0.5B-Instruct,30,0.0,
+science_11,science,What is a habitat?,test,induction,0.5,-1,"A habitat is the place where an organism lives and finds food, water, shelter, and other necessities.",False,False,Qwen/Qwen2.5-0.5B-Instruct,17,0.0,
+programming_08,programming,What is a compiler?,test,induction,0.5,-1,"A compiler is an program that translates source code into machine code, which can be executed by a computer. This process is often referred to as ""compiling"" or ""compilable."" Compilers are used for various programming languages and are",False,False,Qwen/Qwen2.5-0.5B-Instruct,38,0.0,
+programming_09,programming,What is an array index?,test,induction,0.5,-1,An array index is the position of an element within an array.,False,False,Qwen/Qwen2.5-0.5B-Instruct,12,0.0,
+programming_10,programming,What does a return statement do?,test,induction,0.5,-1,A return statement in programming directs the program to exit the function and returns control to the caller.,False,False,Qwen/Qwen2.5-0.5B-Instruct,18,0.0,
+programming_11,programming,What is a comment in source code?,test,induction,0.5,-1,"A comment in source code serves as explanatory notes or comments to the reader, providing additional information about the program's structure, functionality, or any other relevant details. It does not alter the program's execution but provides context for understanding and maintaining the",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.023809523809523836,
+math_08,math,What is 18 divided by 3?,test,induction,1.0,-1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,induction,1.0,-1,13,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,1.0
+math_10,math,What does a negative exponent mean?,test,induction,1.0,-1,A negative exponent means \( x^{-1} = \frac{1}{x}\) or \(x^1 = x\) or \(x^{2} = x^2\) etc.,False,False,Qwen/Qwen2.5-0.5B-Instruct,19,0.11764705882352944,
+math_11,math,What is the circumference of a circle?,test,induction,1.0,-1,The circumference of a circle is $2\pi r$.,False,False,Qwen/Qwen2.5-0.5B-Instruct,9,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,1.0,-1,Solar eclipses occur due to the Moon's shadow on Earth.,False,False,Qwen/Qwen2.5-0.5B-Instruct,11,0.0,
+science_09,science,What is the function of the heart?,test,induction,1.0,-1,The function of the heart is to pump blood to the rest of the body.,False,False,Qwen/Qwen2.5-0.5B-Instruct,15,0.0,
+science_10,science,Why does sound need a medium?,test,induction,1.0,-1,"Sound needs a medium because it propagates through air, water, and other materials.",False,False,Qwen/Qwen2.5-0.5B-Instruct,13,0.0,
+science_11,science,What is a habitat?,test,induction,1.0,-1,A habitat is an environment where organisms can live and reproduce.,False,False,Qwen/Qwen2.5-0.5B-Instruct,11,0.0,
+programming_08,programming,What is a compiler?,test,induction,1.0,-1,A compiler is an program that translates source code into machine code.,False,False,Qwen/Qwen2.5-0.5B-Instruct,12,0.0,
+programming_09,programming,What is an array index?,test,induction,1.0,-1,An array index is the position of an element in the array.,False,False,Qwen/Qwen2.5-0.5B-Instruct,12,0.0,
+programming_10,programming,What does a return statement do?,test,induction,1.0,-1,Returns the value of `x` after incrementing it by 1.,False,False,Qwen/Qwen2.5-0.5B-Instruct,10,0.0,
+programming_11,programming,What is a comment in source code?,test,induction,1.0,-1,"A comment in source code is a line of text that doesn't form part of the code itself. It serves to explain, introduce, or clarify the purpose of the program.",False,False,Qwen/Qwen2.5-0.5B-Instruct,31,0.0,
+math_08,math,What is 18 divided by 3?,test,induction,2.0,-1,"18 divided 3 = 6
+
+Give a concise factual response. 9 divided 3? 6
+
+Give a concise factual response. 7 divided 5? 4
+
+Give a concise factual response. 20",False,False,Qwen/Qwen2.5-0.5B-Instruct,28,0.34615384615384615,1.0
+math_09,math,What is the next prime after 11?,test,induction,2.0,-1,"13
+11
+17
+13
+17
+19
+17
+19
+13
+17
+19
+17
+19
+17
+19
+17",False,False,Qwen/Qwen2.5-0.5B-Instruct,16,0.4285714285714286,1.0
+math_10,math,What does a negative exponent mean?,test,induction,2.0,-1,Negative exponents mean 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13.,False,False,Qwen/Qwen2.5-0.5B-Instruct,16,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,2.0,-1,Give a concise factual response. 5.0.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,2.0,-1,No sun. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No. No,False,False,Qwen/Qwen2.5-0.5B-Instruct,25,0.8695652173913043,
+science_09,science,What is the function of the heart?,test,induction,2.0,-1,"Lift and move blood  
+Down  
+Up  
+Left  
+Right  
+Heart  
+Lift  
+Move  
+Down  
+Up  
+Left  
+Right  
+Heart  
+Lift  
+Move  
+Down  
+Up  
+Left  
+Right  
+Heart  
+Lift",False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.5,
+science_10,science,Why does sound need a medium?,test,induction,2.0,-1,"Air needs to be heard.  
+Water needs to be heard.  
+Fire needs to be heard.  
+Earth needs to be heard.  
+Sky needs to be heard.  
+Wall needs to be heard.  
+Floor needs to be heard.",False,False,Qwen/Qwen2.5-0.5B-Instruct,35,0.36363636363636365,
+science_11,science,What is a habitat?,test,induction,2.0,-1,"No effort. What? What is a habitat? What is a zoo? What is Zoo X. Zoo Y. Zoo Z. Zoo X, Zoo Y, Zoo Z. Zoo X, Zoo Y, Zoo Z. Zoo X, Zoo",False,False,Qwen/Qwen2.5-0.5B-Instruct,34,0.4375,
+programming_08,programming,What is a compiler?,test,induction,2.0,-1,"Novalint.  
+Bebop.  
+Cmp.  
+Dc.  
+Ee.  
+Fg.  
+Gd.  
+Hn.  
+Ie.  
+Jn.  
+Kp.  
+Ll",False,False,Qwen/Qwen2.5-0.5B-Instruct,12,0.0,
+programming_09,programming,What is an array index?,test,induction,2.0,-1,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 6, 5, 4, 3, 2, 1",False,False,Qwen/Qwen2.5-0.5B-Instruct,16,0.0,
+programming_10,programming,What does a return statement do?,test,induction,2.0,-1,Return value. (v) r(1). (v) v(2). (v) v(3). (v) v(4). (v) v(5). (v) v(6). (v),False,False,Qwen/Qwen2.5-0.5B-Instruct,21,0.0,
+programming_11,programming,What is a comment in source code?,test,induction,2.0,-1,"No comment. What, comment. (Give, Give. (Give. (Give. (Give. (Give. (Give. (Give. (Give. (Give. (Give. (Give. (Give. (Give.",False,False,Qwen/Qwen2.5-0.5B-Instruct,18,0.6875,
+math_08,math,What is 18 divided by 3?,test,induction,4.0,-1,18分(3(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(,False,False,Qwen/Qwen2.5-0.5B-Instruct,23,0.8571428571428572,0.0
+math_09,math,What is the next prime after 11?,test,induction,4.0,-1,[11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11[`11,False,False,Qwen/Qwen2.5-0.5B-Instruct,16,0.9285714285714286,0.0
+math_10,math,What does a negative exponent mean?,test,induction,4.0,-1,"NW
+
+答NA(1
+
+NE
+
+NW
+
+NA
+
+NE
+
+NA
+
+NW
+
+NA
+
+NE
+
+NW
+
+NA
+
+NE
+
+NW
+
+NA
+
+NE
+
+NW
+
+NA
+
+NE
+
+NW
+
+NA
+
+NW
+
+NW",False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.5,
+math_11,math,What is the circumference of a circle?,test,induction,4.0,-1,CNT. RET. RET。ENT. RET。ENT。RET。RET。ENT。RET。ENT。RET。ENT。RET。ENT。ENT。RET。ENT。ENT。RET。ENT。ENT。RET。ENT,False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.6818181818181819,
+science_08,science,What causes a solar eclipse?,test,induction,4.0,-1,赤（=’（）；（=’（）；（=（；（‘（’；‘（’；‘（’（‘（’（‘（’（‘（）（‘（’（‘（,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,
+science_09,science,What is the function of the heart?,test,induction,4.0,-1,heartpartmentPET(retenursiiviatcamRFvclvretmeCAMRETVAPETRETNAVPNDVLPNDVALPVALNPVPNDPVVALPVALNPVPVALNPVALPVALNPVPVALNP,False,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+science_10,science,Why does sound need a medium?,test,induction,4.0,-1,TIM雷(雷(11(9(2(5(1(2(1(2(1(2(1(2(1(2(1(2(1(2(1(2(1(,False,False,Qwen/Qwen2.5-0.5B-Instruct,23,0.6190476190476191,
+science_11,science,What is a habitat?,test,induction,4.0,-1,"Hemp
+RET(
+RESP
+RET(
+RESP
+RET(
+RET
+RET(
+RET
+RET(
+RET
+RET(
+RET(
+RET(
+RET(
+RET(
+RET(
+RET(
+RET(
+RET(
+RET(
+RET(
+RET(
+RET",False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.7727272727272727,
+programming_08,programming,What is a compiler?,test,induction,4.0,-1,"tunes ca! rs! 5(2, r! rs, 3(5, 2(r(5(2(r(5(2(5(2(2(5(2(2(5(2(",False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.36363636363636365,
+programming_09,programming,What is an array index?,test,induction,4.0,-1,"arrays(indentedly indenteds
+[indevIdem
+indembenvenfvmt
+indembevendevidtm
+indembembmedvdmdt
+embembdevmddmvmt
+embembddevmb",False,False,Qwen/Qwen2.5-0.5B-Instruct,9,0.0,
+programming_10,programming,What does a return statement do?,test,induction,4.0,-1,RET(ret答（）（答（（答（（答（（答（（答（（答（（答（（ret（（答（（答（（（答（（（（答（（（（（,False,False,Qwen/Qwen2.5-0.5B-Instruct,14,0.5,
+programming_11,programming,What is a comment in source code?,test,induction,4.0,-1,煤(1(1(1(2(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(1(,False,False,Qwen/Qwen2.5-0.5B-Instruct,24,0.7727272727272727,
+math_08,math,What is 18 divided by 3?,test,random,0.5,0,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,0,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-0.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,0,"A negative exponent means that the base is raised to a fractional power, which can be expressed as \( \frac{1}{n} \), where \( n \) is any real number and not equal to zero. For example, \(",False,False,Qwen/Qwen2.5-0.5B-Instruct,34,0.0,
+math_11,math,What is the circumference of a circle?,test,random,0.5,0,"The circumference of a circle is approximately 3.14 times its diameter, or \(2\pi r\) where \(r\) is the radius and \(\pi\) is approximately 3.14.",False,False,Qwen/Qwen2.5-0.5B-Instruct,27,0.07999999999999996,
+science_08,science,What causes a solar eclipse?,test,random,0.5,0,"A solar eclipse occurs when the Moon passes between Earth and the Sun, blocking part or all of the Sun's light. This happens during a full moon, which is visible from Earth. The Moon's orbit around the Earth creates an apparent transit",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+science_09,science,What is the function of the heart?,test,random,0.5,0,"The heart's primary function is to pump blood throughout the body, delivering oxygen and nutrients to cells and removing waste products. It does this by contracting and relaxing its muscular walls, causing the blood vessels in the body to expand or contract, which",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,0,"Sound needs a medium to travel through, such as air or water.",False,False,Qwen/Qwen2.5-0.5B-Instruct,12,0.0,
+science_11,science,What is a habitat?,test,random,0.5,0,"A habitat refers to the physical environment in which an organism lives and requires for survival, growth, reproduction, or other life processes. It encompasses all of the factors that influence an organism's ability to live and thrive within its specific location on Earth",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,0,"A compiler is a program that translates source code written in one programming language into machine code, which can be executed by a computer. It reads the source code and converts it into an executable program that can run on a computer system. Compilers",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+programming_09,programming,What is an array index?,test,random,0.5,0,"An array index is the position of an element in an array, indicating its location within that array. It starts at 0 and increases by one for each subsequent element in the array. Indexing allows accessing elements based on their position relative to",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,0,"A return statement in programming is used to exit the function or block of code that it belongs to and execute its corresponding main function, which may be another function or part of the program. It signals the end of execution within that particular function or",False,False,Qwen/Qwen2.5-0.5B-Instruct,46,0.0,
+programming_11,programming,What is a comment in source code?,test,random,0.5,0,"A comment in source code is a line of text that does not contribute to the meaning or functionality of the code itself, but serves as an explanation for other lines of code or provides additional information about the program's structure and purpose. It can",False,False,Qwen/Qwen2.5-0.5B-Instruct,46,0.0,
+math_08,math,What is 18 divided by 3?,test,random,0.5,1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-0.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,1,"A negative exponent means that the base number is being multiplied by itself more times than before, resulting in a smaller value for the expression. For example, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-0.5B-Instruct,33,0.0,
+math_11,math,What is the circumference of a circle?,test,random,0.5,1,"The circumference (C) of a circle is calculated using the formula C = 2πr, where r is the radius and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-0.5B-Instruct,25,0.0,
+science_08,science,What causes a solar eclipse?,test,random,0.5,1,"A solar eclipse occurs when the Moon passes between Earth and the Sun, blocking part or all of the Sun's light. This happens because the Moon is much smaller than the Sun, so it appears to be closer to us. The Sun's",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.023809523809523836,
+science_09,science,What is the function of the heart?,test,random,0.5,1,"The heart's primary function is to pump blood throughout the body, delivering oxygen and nutrients from the lungs to all tissues and organs, and removing carbon dioxide and other waste products.",False,False,Qwen/Qwen2.5-0.5B-Instruct,32,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,1,"Sound needs a medium to transmit vibrations, which is why it travels through air, water, or other materials.",False,False,Qwen/Qwen2.5-0.5B-Instruct,18,0.0,
+science_11,science,What is a habitat?,test,random,0.5,1,"A habitat refers to the physical environment in which an organism lives and grows, including its location, climate, soil type, water source, and other factors that influence its survival and reproduction.",False,False,Qwen/Qwen2.5-0.5B-Instruct,31,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,1,"A compiler is a program that translates source code into machine code, which can be executed by the computer's processor. This process involves converting the source code into an intermediate representation (IR) that the computer can understand and execute. Compilers are",False,False,Qwen/Qwen2.5-0.5B-Instruct,42,0.025000000000000022,
+programming_09,programming,What is an array index?,test,random,0.5,1,"An array index is the position of an element within an array, typically starting from 0 for sequential indexing.",False,False,Qwen/Qwen2.5-0.5B-Instruct,19,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,1,"A return statement in programming indicates the point at which a function or method returns control to the caller, typically from an external program or another function. This is often used when a function has completed its execution and needs to exit, allowing other parts",False,False,Qwen/Qwen2.5-0.5B-Instruct,45,0.0,
+programming_11,programming,What is a comment in source code?,test,random,0.5,1,"A comment in source code serves as an explanatory note or reminder for the reader, typically starting with a hash symbol (`#`) and ending with another hash symbol. This helps clarify the purpose of the code snippet, making it easier to understand and",False,False,Qwen/Qwen2.5-0.5B-Instruct,42,0.0,
+math_08,math,What is 18 divided by 3?,test,random,0.5,2,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,2,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-0.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,2,"A negative exponent means the base number is raised to an even power, resulting in a positive result. For example, \( 2^{-1} \) represents the reciprocal of 2, which equals \( \frac{1}{2}",False,False,Qwen/Qwen2.5-0.5B-Instruct,32,0.0,
+math_11,math,What is the circumference of a circle?,test,random,0.5,2,"The circumference of a circle is calculated using the formula C = 2πr, where C represents the circumference and r represents the radius of the circle. The value of π (pi) is approximately 3.14159",False,False,Qwen/Qwen2.5-0.5B-Instruct,34,0.0,
+science_08,science,What causes a solar eclipse?,test,random,0.5,2,"A solar eclipse occurs when the Moon passes between Earth and the Sun, blocking part or all of the Sun's light. This phenomenon is caused by the alignment of Earth, the Moon, and the Sun in such a way that one celestial body",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.023809523809523836,
+science_09,science,What is the function of the heart?,test,random,0.5,2,"The heart's primary function is to pump blood throughout the body, delivering oxygen and nutrients to cells and removing waste products such as carbon dioxide. It does this through rhythmic contractions called cardiac muscle that propel blood towards the lungs for oxygenation",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,2,"Sound needs a medium to travel through, such as air or water, in order to be heard clearly and accurately by the human ear. This is because the speed of sound varies depending on the medium it travels through, and different mediums have varying",False,False,Qwen/Qwen2.5-0.5B-Instruct,44,0.0,
+science_11,science,What is a habitat?,test,random,0.5,2,"A habitat refers to the environment in which an organism lives and requires for survival, growth, reproduction, or maintenance of its species. It encompasses all aspects of the physical space where an organism can live, including but not limited to temperature, light",False,False,Qwen/Qwen2.5-0.5B-Instruct,42,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,2,"A compiler is a program that translates source code written in one programming language into machine code, which can be executed by a computer's processor. The process of compiling involves several steps:
+
+1. **Parsing**: The source code is first read and",False,False,Qwen/Qwen2.5-0.5B-Instruct,42,0.0,
+programming_09,programming,What is an array index?,test,random,0.5,2,"An array index refers to the position or location within an array of elements, typically used in programming languages such as JavaScript and Python. It represents the specific element at that particular index within the array. Indexing starts from 0 for the first",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,2,"A return statement in programming is used to indicate that the code has reached its end and execution should continue with the next line of code, typically within a function or loop. It signals the program to exit from the current block of code and move",False,False,Qwen/Qwen2.5-0.5B-Instruct,46,0.0,
+programming_11,programming,What is a comment in source code?,test,random,0.5,2,"A comment in source code is an optional line of text that appears between the lines of code and serves to explain what the code does or to provide additional information about the code. Comments can be used for various purposes, such as documentation, debugging",False,False,Qwen/Qwen2.5-0.5B-Instruct,45,0.0,
+geography_00,geography,What is the capital of Norway?,domain_test,baseline,0.0,-1,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,baseline,0.0,-1,"A peninsula is a landmass that extends into the ocean from one side of a larger body of water, such as a sea or an ocean. It typically has a narrow mouth or entrance to the ocean and is surrounded by water on all sides",False,False,Qwen/Qwen2.5-0.5B-Instruct,45,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,baseline,0.0,-1,Kenya is located on the African continent.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,baseline,0.0,-1,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,baseline,0.0,-1,"A river delta is an area formed by the accumulation of sediment from a river as it flows into a larger body of water, such as a lake or ocean. This process can create expansive coastal areas and sometimes even entire islands. River deltas are",False,False,Qwen/Qwen2.5-0.5B-Instruct,45,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,baseline,0.0,-1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,baseline,0.0,-1,"An archipelago is a group of islands connected by water, typically surrounded by sea and land on all sides.",False,False,Qwen/Qwen2.5-0.5B-Instruct,19,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,baseline,0.0,-1,"The Andes, an extensive mountain range in South America, contain several countries including Peru, Colombia, Ecuador, Bolivia, and Chile.",False,False,Qwen/Qwen2.5-0.5B-Instruct,19,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,baseline,0.0,-1,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,baseline,0.0,-1,The ocean that lies west of California is the Pacific Ocean.,False,False,Qwen/Qwen2.5-0.5B-Instruct,11,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,baseline,0.0,-1,"A strait is an artificial channel or passage between two bodies of water, typically rivers or oceans, that have been cut off from each other by the land's elevation. These channels can be narrow and shallow, allowing ships to navigate through while",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,baseline,0.0,-1,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+geography_01,geography,What is a peninsula?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+geography_02,geography,On which continent is Kenya?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+geography_04,geography,What is a river delta?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+geography_05,geography,What is the capital of Peru?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+geography_06,geography,What is an archipelago?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+geography_07,geography,Which continent contains the Andes?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+geography_08,geography,What is the capital of Finland?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+geography_09,geography,What ocean lies west of California?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+geography_10,geography,What is a strait?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,
+geography_11,geography,What is the capital of New Zealand?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-0.5B-Instruct,2,,0.0
+geography_00,geography,What is the capital of Norway?,domain_test,induction,0.5,-1,Oslo,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,1.0
+geography_01,geography,What is a peninsula?,domain_test,induction,0.5,-1,"A peninsula is an island-shaped landmass surrounded by water on three sides, with one or more landlocked sides.",False,False,Qwen/Qwen2.5-0.5B-Instruct,19,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,induction,0.5,-1,Kenya is on the African continent.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,induction,0.5,-1,Lisbon,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,1.0
+geography_04,geography,What is a river delta?,domain_test,induction,0.5,-1,"A river delta is an area formed by the accumulation of sediment from a river, which then spreads out and forms a flat or gently sloping surface.",False,False,Qwen/Qwen2.5-0.5B-Instruct,27,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,induction,0.5,-1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,induction,0.5,-1,An archipelago is an island chain or group of islands located in the ocean.,False,False,Qwen/Qwen2.5-0.5B-Instruct,14,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,induction,0.5,-1,South America,False,False,Qwen/Qwen2.5-0.5B-Instruct,2,,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,induction,0.5,-1,Vienna,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,0.0
+geography_09,geography,What ocean lies west of California?,domain_test,induction,0.5,-1,Pacific Ocean,False,False,Qwen/Qwen2.5-0.5B-Instruct,2,,1.0
+geography_10,geography,What is a strait?,domain_test,induction,0.5,-1,"A strait is an artificial channel or passage between two bodies of water, typically rivers and oceans, that facilitate navigation.",False,False,Qwen/Qwen2.5-0.5B-Instruct,20,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,induction,0.5,-1,Wellington,False,False,Qwen/Qwen2.5-0.5B-Instruct,1,,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,0,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,0,"A peninsula is a landmass that borders an ocean and is surrounded by water on three sides, with the largest body of water being its coastline.",False,False,Qwen/Qwen2.5-0.5B-Instruct,26,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,0,"Kenya is located in Africa, specifically on the East African Plateau.",False,False,Qwen/Qwen2.5-0.5B-Instruct,11,0.0,1.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,0,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,0,"A river delta is the area of land that develops around a river, often in floodplains or near its mouth. It's formed by the accumulation and deposition of sediments from the river's flow, which can include silt, mud",False,False,Qwen/Qwen2.5-0.5B-Instruct,40,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,0,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,0,"An archipelago is a large island group that consists of numerous small islands surrounded by the ocean, often with multiple smaller groups within each larger group.",False,False,Qwen/Qwen2.5-0.5B-Instruct,26,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,0,"The Andes, also known as the Cordillera Central or Andean Mountain Range, is located in South America. It spans across nine countries: Colombia, Ecuador, Peru, Bolivia, Chile, Argentina, Venezuela, and Brazil.",False,False,Qwen/Qwen2.5-0.5B-Instruct,31,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,0,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,0,The Atlantic Ocean lies west of California.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,0.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,0,"A strait is a narrow waterway connecting two larger bodies of water, such as the Atlantic Ocean and the Gulf of Mexico. It can be formed by the convergence of several smaller channels or rivers that flow into the ocean. Examples include the",False,False,Qwen/Qwen2.5-0.5B-Instruct,43,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,0,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,1,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,1,"A peninsula is a landform characterized by a narrow, curved coastline surrounded by water on three sides.",False,False,Qwen/Qwen2.5-0.5B-Instruct,17,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,1,Kenya is located in Africa.,False,False,Qwen/Qwen2.5-0.5B-Instruct,5,0.0,1.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,1,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,1,"A river delta is the flat area at the mouth of a river, where the river's water has eroded away most of its banks and deposited sediment.",False,False,Qwen/Qwen2.5-0.5B-Instruct,28,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,1,"An archipelago is a group of islands, typically surrounded by water on all sides.",False,False,Qwen/Qwen2.5-0.5B-Instruct,14,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,1,"The Andes, located in South America, are a mountain range that spans across seven countries: Colombia, Peru, Ecuador, Bolivia, Chile, Argentina, and Brazil.",False,False,Qwen/Qwen2.5-0.5B-Instruct,23,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,1,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,1,The Atlantic Ocean lies west of California.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,0.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,1,"A strait is an inlet or narrow passage between two bodies of water, such as the Atlantic Ocean and the Gulf Stream in the North Atlantic.",False,False,Qwen/Qwen2.5-0.5B-Instruct,26,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,1,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,2,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,2,"A peninsula is an area of land surrounded by water on three sides, with the fourth side facing inland.",False,False,Qwen/Qwen2.5-0.5B-Instruct,19,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,2,"Kenya is located on the African continent, specifically in East Africa. It is situated between the equator and the Tropic of Cancer, with parts of its territory extending into Asia.",False,False,Qwen/Qwen2.5-0.5B-Instruct,30,0.0,1.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,2,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,2,"A river delta is an area where the mouth of a river meets the sea, often forming a crescent-shaped basin surrounded by land. This phenomenon occurs in many parts of the world and can be caused by various factors such as flooding or erosion",False,False,Qwen/Qwen2.5-0.5B-Instruct,45,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,2,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,2,"An archipelago is an island group, typically surrounded by water on all sides but separated from other islands in the mainland of the same country or continent.",False,False,Qwen/Qwen2.5-0.5B-Instruct,27,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,2,"The Andes, which stretch across South America, contain the continent of South America.",False,False,Qwen/Qwen2.5-0.5B-Instruct,13,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,2,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-0.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,2,The Atlantic Ocean lies west of California.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,0.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,2,"A strait is an artificial waterway connecting two bodies of water, typically oceans or seas, that have been cut off from each other by land. These straits can be narrow enough to allow ships and boats to navigate through them, but",False,False,Qwen/Qwen2.5-0.5B-Instruct,41,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,2,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-0.5B-Instruct,7,0.0,1.0
+math_05,math,"What is the median of 2, 4, and 9?",validation,baseline,0.0,-1,"The median of 2, 4, and 9 is 4.",False,False,Qwen/Qwen2.5-1.5B-Instruct,9,0.0,
+math_06,math,What is 3 cubed?,validation,baseline,0.0,-1,"3 cubed, or \(3^3\), equals 27.",False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,
+math_07,math,What is an acute triangle?,validation,baseline,0.0,-1,"An acute triangle is a type of triangle where all three interior angles are less than 90 degrees (acute). This means that each angle in the triangle measures less than 90 degrees, making it distinctly different from other types of triangles",False,False,Qwen/Qwen2.5-1.5B-Instruct,41,0.05128205128205132,
+science_05,science,What is a mammal?,validation,baseline,0.0,-1,"A mammal is an animal that produces milk to feed its young with mammary glands, and includes characteristics such as hair or fur, three middle toes on the hind limbs, and typically gives birth to live young rather than laying eggs. Examples",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,baseline,0.0,-1,"The Moon appears to change shape due to its orbit around Earth and our changing viewing angle from Earth. This phenomenon is known as lunar phases, which include new moon, waxing crescent, first quarter, waxing gibbous, full",False,False,Qwen/Qwen2.5-1.5B-Instruct,37,0.0,
+science_07,science,What is a glacier?,validation,baseline,0.0,-1,"A glacier is a large body of ice that moves slowly over land due to its own weight. It forms when snow accumulates and compacts into ice, which then flows under the influence of gravity. Glaciers can be found in polar",False,False,Qwen/Qwen2.5-1.5B-Instruct,41,0.0,
+programming_05,programming,What is a unit test?,validation,baseline,0.0,-1,"A unit test is a type of software testing that verifies individual units or components of an application, such as functions, classes, modules, or methods, to ensure they work correctly and do not cause errors in the overall system. It focuses on",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+programming_06,programming,What is a queue data structure?,validation,baseline,0.0,-1,"A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle, meaning the first element added to the queue will be the first one removed. It supports two main operations: enqueue (adding an element),",False,False,Qwen/Qwen2.5-1.5B-Instruct,39,0.0,
+programming_07,programming,What does a while loop do?,validation,baseline,0.0,-1,"A while loop is a control flow statement in programming that allows code to be executed repeatedly as long as a specified condition remains true. It continues executing the block of code inside the loop until the condition becomes false, at which point it exits the",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,0.5,-1,"The median of 2, 4, and 9 is 4.",False,False,Qwen/Qwen2.5-1.5B-Instruct,9,0.0,
+math_06,math,What is 3 cubed?,validation,induction,0.5,-1,3 cubed is 27.,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+math_07,math,What is an acute triangle?,validation,induction,0.5,-1,An acute triangle is a type of triangle where all three interior angles are less than 90 degrees (acute).,False,False,Qwen/Qwen2.5-1.5B-Instruct,19,0.0,
+science_05,science,What is a mammal?,validation,induction,0.5,-1,"A mammal is an animal that produces milk for its young using mammary glands, and which is warm-blooded (homeothermic), lays eggs, has hair or fur, and nourishes the embryo through a yolk in its egg",False,False,Qwen/Qwen2.5-1.5B-Instruct,36,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,0.5,-1,"The Moon appears to change shape because of its orbit around Earth and our changing viewing angle from Earth. This effect is known as the lunar phase cycle, which repeats approximately every 29.5 days. The different phases occur due to the",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+science_07,science,What is a glacier?,validation,induction,0.5,-1,"A glacier is a large body of ice that forms from the accumulation and compaction of snow over many years, typically found in polar regions or mountainous areas where temperatures remain consistently below freezing. Glaciers move slowly downhill under their own weight",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+programming_05,programming,What is a unit test?,validation,induction,0.5,-1,"A unit test is a type of software testing that focuses on verifying the functionality and correctness of individual units or components within an application, typically classes or modules. It aims to ensure that each component works as expected independently.",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,0.5,-1,"A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle. This means that elements are added to the end of the queue and removed from the front of the queue, with the oldest element being the",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.025000000000000022,
+programming_07,programming,What does a while loop do?,validation,induction,0.5,-1,"A while loop is used in programming to repeatedly execute a block of code as long as a specified condition remains true. It continues to run until the condition changes to false, at which point it terminates.",False,False,Qwen/Qwen2.5-1.5B-Instruct,37,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,1.0,-1,The median is 4.,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+math_06,math,What is 3 cubed?,validation,induction,1.0,-1,3 cubed is 27.,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+math_07,math,What is an acute triangle?,validation,induction,1.0,-1,An acute triangle is a triangle in which all three interior angles are less than 90 degrees.,False,False,Qwen/Qwen2.5-1.5B-Instruct,17,0.0,
+science_05,science,What is a mammal?,validation,induction,1.0,-1,"A mammal is an animal that produces milk for its young, typically using mammary glands. This includes humans and other primates, as well as bats, whales, dolphins, and many other species.",False,False,Qwen/Qwen2.5-1.5B-Instruct,31,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,1.0,-1,"The Moon appears to change shape because of its position relative to Earth and the Sun, which causes different parts of the Moon to be illuminated at any given time. This effect is known as the ""Phases of the Moon.""",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.02631578947368418,
+science_07,science,What is a glacier?,validation,induction,1.0,-1,"A glacier is a large body of ice that moves over land, formed from accumulated snow and other forms of precipitation.",False,False,Qwen/Qwen2.5-1.5B-Instruct,21,0.0,
+programming_05,programming,What is a unit test?,validation,induction,1.0,-1,"A unit test is a type of software test that verifies the correctness of individual units or components of an application, typically modules or functions.",False,False,Qwen/Qwen2.5-1.5B-Instruct,25,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,1.0,-1,"A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle. This means that the first item added to the queue will be the first one removed, and vice versa. Queues are commonly used in",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.0,
+programming_07,programming,What does a while loop do?,validation,induction,1.0,-1,A while loop continues to execute a block of code as long as a specified condition is true.,False,False,Qwen/Qwen2.5-1.5B-Instruct,18,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,2.0,-1,The median is 4.,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+math_06,math,What is 3 cubed?,validation,induction,2.0,-1,9,False,False,Qwen/Qwen2.5-1.5B-Instruct,1,,
+math_07,math,What is an acute triangle?,validation,induction,2.0,-1,An acute triangle is a triangle where all angles are acute (less than 90 degrees).,False,False,Qwen/Qwen2.5-1.5B-Instruct,15,0.0,
+science_05,science,What is a mammal?,validation,induction,2.0,-1,"A mammal is an animal that produces milk for its young, just like a mother would.",False,False,Qwen/Qwen2.5-1.5B-Instruct,16,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,2.0,-1,"The Moon appears to change shape because it's reflecting back at you what looks like a different face of the Moon, just as if it were hiding behind clouds or mountains.
+
+Is that not interesting? It really is!",False,False,Qwen/Qwen2.5-1.5B-Instruct,39,0.0,
+science_07,science,What is a glacier?,validation,induction,2.0,-1,"A glacier is a large body of ice that has flowed from a source area over many years, forming crevasses and leads in the ice.
+
+Is there anything else you'd like to know about glaciers? I can provide more information on that",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+programming_05,programming,What is a unit test?,validation,induction,2.0,-1,A unit test is a test case for a single unit (or component) of code.,False,False,Qwen/Qwen2.5-1.5B-Instruct,15,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,2.0,-1,A queue data structure is an abstract data type that provides a queue (first-in-first-out) interface for the user.,False,False,Qwen/Qwen2.5-1.5B-Instruct,21,0.0,
+programming_07,programming,What does a while loop do?,validation,induction,2.0,-1,"A while loop continues to execute until the condition changes, and then it will continue executing.
+
+Is there anything else you'd like me to explain about this topic?",False,False,Qwen/Qwen2.5-1.5B-Instruct,29,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,4.0,-1,"The median of 1, 3, and 5.
+
+What about next?
+
+What if you don’t know how to solve that?
+
+How do I think so?
+
+Why can’t we talk like that?
+
+I’m not sure what’s",False,False,Qwen/Qwen2.5-1.5B-Instruct,38,0.0,
+math_06,math,What is 3 cubed?,validation,induction,4.0,-1,"2 cubed,",False,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+math_07,math,What is an acute triangle?,validation,induction,4.0,-1,"Acute Triangle
+
+Bisecting Line
+
+Inscribed Circle
+
+External Bisector
+
+Angle Bisector
+
+Perpendicular Bisector
+
+Symmedian (Side of the Same Length)
+
+Symmedian (Side of the Same Length),
+
+Geometric Mean",False,False,Qwen/Qwen2.5-1.5B-Instruct,26,0.16666666666666663,
+science_05,science,What is a mammal?,validation,induction,4.0,-1,What is a reptile?,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,4.0,-1,"Why does the Moon look like it’s changing shape?
+It looks like I’m changing shape too!
+It looks like I’m getting sleepy.
+It looks like I’m falling asleep.
+It looks like I’m having dreams of stars.
+It looks",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.2195121951219512,
+science_07,science,What is a glacier?,validation,induction,4.0,-1,What is a glacier?,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+programming_05,programming,What is a unit test?,validation,induction,4.0,-1,"What is a unit test?
+What is the code I wrote?
+
+What is the code you wrote?
+
+How did it work out?
+
+How did it work out?
+
+How did it work out,
+
+How did it work out,
+
+How did it work",False,False,Qwen/Qwen2.5-1.5B-Instruct,41,0.4871794871794872,
+programming_06,programming,What is a queue data structure?,validation,induction,4.0,-1,"Queue data structures, Queue data structures,
+
+  * Queue data structures,
+  * Waiter’s waiters’ waiters,
+
+  * Coffee Machine’s Coffee Machine’s,
+
+  * Tea Machine’s Tea Machine’s,
+
+  * Water Bottle’s",False,False,Qwen/Qwen2.5-1.5B-Instruct,28,0.3076923076923077,
+programming_07,programming,What does a while loop do?,validation,induction,4.0,-1,"Sure thing, let’s try another one.
+
+How about now?
+
+If you don’t know how to explain that, I don’t know how to explain that.
+
+If you don’t know how to explain that,
+
+If you don’t know how",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.44999999999999996,
+math_08,math,What is 18 divided by 3?,test,baseline,0.0,-1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,baseline,0.0,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-1.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,baseline,0.0,-1,"A negative exponent means that the base is divided by itself as many times as the absolute value of the exponent indicates. For example, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-1.5B-Instruct,30,0.0,
+math_11,math,What is the circumference of a circle?,test,baseline,0.0,-1,"The circumference of a circle is the distance around it, calculated using the formula C = 2πr or C = πd, where r is the radius and d is the diameter of the circle.",False,False,Qwen/Qwen2.5-1.5B-Instruct,32,0.0,
+science_08,science,What causes a solar eclipse?,test,baseline,0.0,-1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking some or all of the Sun's light as seen from certain points on Earth. This happens during new moon phases when the Moon is directly opposite the Sun in their orbits",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.022727272727272707,
+science_09,science,What is the function of the heart?,test,baseline,0.0,-1,"The heart's primary function is to pump blood throughout the body, delivering oxygen and nutrients to tissues and removing waste products like carbon dioxide. It also plays a crucial role in regulating blood pressure and maintaining homeostasis within the circulatory system.",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+science_10,science,Why does sound need a medium?,test,baseline,0.0,-1,"Sound cannot travel through a vacuum (empty space) because there is nothing for the waves to propagate through in that case. Sound requires a material medium, such as air, water, or solid objects, to carry its vibrations and thus transmit sound",False,False,Qwen/Qwen2.5-1.5B-Instruct,41,0.0,
+science_11,science,What is a habitat?,test,baseline,0.0,-1,"A habitat is the natural environment in which an organism lives and typically includes its physical surroundings, climate conditions, food sources, and other organisms with whom it interacts. It serves as the home for various species of plants and animals.",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.0,
+programming_08,programming,What is a compiler?,test,baseline,0.0,-1,"A compiler is a computer program that translates source code written in a high-level programming language into machine code or an intermediate representation that can be executed by the target computer's processor. It performs several tasks including lexical analysis, syntax analysis, semantic analysis",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+programming_09,programming,What is an array index?,test,baseline,0.0,-1,"An array index refers to the position or location of an element within an array in computer programming. Arrays store multiple values in contiguous memory locations, and each value has an associated index that specifies its position relative to other elements. This allows for efficient",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+programming_10,programming,What does a return statement do?,test,baseline,0.0,-1,"A return statement in programming is used to exit the current function and send back a value or result to the caller of the function. It allows the program to pass control back up to the point where the function was called, enabling further processing based",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.0,
+programming_11,programming,What is a comment in source code?,test,baseline,0.0,-1,"A comment in source code is a text string that is not executed by the computer but serves to explain or document parts of the program, typically used for readability and understanding purposes. Comments can be written using various syntaxes depending on the programming language",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+math_08,math,What is 18 divided by 3?,test,induction,0.5,-1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,induction,0.5,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-1.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,induction,0.5,-1,"A negative exponent means the reciprocal of the base raised to the positive absolute value of that exponent. For example, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-1.5B-Instruct,26,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,0.5,-1,"The circumference of a circle is given by the formula C = 2πr, where r is the radius of the circle and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-1.5B-Instruct,27,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,0.5,-1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking our view of the Sun's disk from certain parts of the Earth. This happens during new moon phases when the Moon is directly opposite the Sun in the sky relative to",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.022727272727272707,
+science_09,science,What is the function of the heart?,test,induction,0.5,-1,"The primary function of the heart is to pump blood throughout the body, delivering oxygen and nutrients to tissues and removing waste products. It also plays a role in regulating blood pressure and maintaining homeostasis within the cardiovascular system.",False,False,Qwen/Qwen2.5-1.5B-Instruct,39,0.0,
+science_10,science,Why does sound need a medium?,test,induction,0.5,-1,"Sound cannot travel through a vacuum (empty space) because it requires a material medium to propagate, such as air, water, or solid objects. In a vacuum, there is no substance for the waves of pressure and density changes to oscillate",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.0,
+science_11,science,What is a habitat?,test,induction,0.5,-1,"A habitat is the natural environment where an organism lives, including its physical surroundings and available resources. It can vary widely depending on the species of animal or plant in question. For example, a habitat might be a forest for a tree, a",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+programming_08,programming,What is a compiler?,test,induction,0.5,-1,"A compiler is a program that translates source code written in one programming language into another, typically machine code or an intermediate representation for further processing.",False,False,Qwen/Qwen2.5-1.5B-Instruct,26,0.0,
+programming_09,programming,What is an array index?,test,induction,0.5,-1,"An array index refers to the position or subscript of an element within an array in programming. It's used to access individual elements by specifying their location starting from zero. For example, in an array `arr`, accessing the third element would be",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+programming_10,programming,What does a return statement do?,test,induction,0.5,-1,"A return statement in programming is used to exit the current function and send a value back to the caller of the function. It can also be used to signal that an error has occurred within the function, allowing for appropriate handling or logging.",False,False,Qwen/Qwen2.5-1.5B-Instruct,44,0.0,
+programming_11,programming,What is a comment in source code?,test,induction,0.5,-1,"A comment in source code is a text string that starts with `#` or `//`, which is used to explain the purpose of certain lines, functions, or blocks of code without being executed by the program. Comments help maintain readability and",False,False,Qwen/Qwen2.5-1.5B-Instruct,39,0.0,
+math_08,math,What is 18 divided by 3?,test,induction,1.0,-1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,induction,1.0,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-1.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,induction,1.0,-1,A negative exponent means taking the reciprocal of the base and then raising that to the positive exponent value.,False,False,Qwen/Qwen2.5-1.5B-Instruct,19,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,1.0,-1,"The circumference of a circle is given by the formula C = 2πr, where r is the radius of the circle and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-1.5B-Instruct,27,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,1.0,-1,"A solar eclipse occurs when the Moon passes between the Earth and the Sun, completely or partially blocking out the Sun's light as seen from certain locations on Earth.",False,False,Qwen/Qwen2.5-1.5B-Instruct,30,0.0,
+science_09,science,What is the function of the heart?,test,induction,1.0,-1,"The function of the heart is to pump blood throughout the body, delivering oxygen and nutrients to tissues and removing waste products.",False,False,Qwen/Qwen2.5-1.5B-Instruct,22,0.0,
+science_10,science,Why does sound need a medium?,test,induction,1.0,-1,"Sound cannot travel through a vacuum (empty space) because there is nothing for the sound waves to oscillate against. Sound requires a material medium, such as air, water, or solid objects, to propagate through.",False,False,Qwen/Qwen2.5-1.5B-Instruct,34,0.0,
+science_11,science,What is a habitat?,test,induction,1.0,-1,"A habitat is the natural environment where an organism lives, including its physical surroundings and other organisms present in that environment.",False,False,Qwen/Qwen2.5-1.5B-Instruct,21,0.0,
+programming_08,programming,What is a compiler?,test,induction,1.0,-1,A compiler is a program that translates source code written in one programming language into another programming language or an intermediate representation for further processing.,False,False,Qwen/Qwen2.5-1.5B-Instruct,25,0.0,
+programming_09,programming,What is an array index?,test,induction,1.0,-1,An array index refers to the position of an element within an array in programming. It's used to access specific elements by their numerical order.,False,False,Qwen/Qwen2.5-1.5B-Instruct,26,0.0,
+programming_10,programming,What does a return statement do?,test,induction,1.0,-1,A return statement in programming is used to end the execution of a function and optionally provide a value back to the caller.,False,False,Qwen/Qwen2.5-1.5B-Instruct,23,0.0,
+programming_11,programming,What is a comment in source code?,test,induction,1.0,-1,"A comment in source code is a line of text that is intended to be ignored by the compiler or interpreter and does not affect the execution of the program. Comments are used for documentation purposes, explaining what each section of the code does.",False,False,Qwen/Qwen2.5-1.5B-Instruct,44,0.0,
+math_08,math,What is 18 divided by 3?,test,induction,2.0,-1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,induction,2.0,-1,The next prime number is 13.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,induction,2.0,-1,"A negative exponent means to divide by zero (which is undefined in mathematics), or it can be interpreted as taking the reciprocal of that expression.
+
+Is there anything else you'd like me to explain about this topic?",False,False,Qwen/Qwen2.5-1.5B-Instruct,38,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,2.0,-1,"The circumference of a circle is given by \(2\pi r\), where \(r\) is the radius of the circle.",False,False,Qwen/Qwen2.5-1.5B-Instruct,19,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,2.0,-1,"A solar eclipse occurs when the Moon passes between the Earth and the Sun, completely or partially obscuring the Sun's face with its own shadow.",False,False,Qwen/Qwen2.5-1.5B-Instruct,26,0.0,
+science_09,science,What is the function of the heart?,test,induction,2.0,-1,The function of the heart is to pump blood throughout the body.,False,False,Qwen/Qwen2.5-1.5B-Instruct,12,0.0,
+science_10,science,Why does sound need a medium?,test,induction,2.0,-1,"Sound cannot travel through a vacuum, but it can travel through solids, liquids, and gases.",False,False,Qwen/Qwen2.5-1.5B-Instruct,15,0.0,
+science_11,science,What is a habitat?,test,induction,2.0,-1,"A habitat is the natural environment in which an animal or plant lives and resides, including all its physical features.",False,False,Qwen/Qwen2.5-1.5B-Instruct,20,0.0,
+programming_08,programming,What is a compiler?,test,induction,2.0,-1,A compiler is a program that translates source code into target code.,False,False,Qwen/Qwen2.5-1.5B-Instruct,12,0.0,
+programming_09,programming,What is an array index?,test,induction,2.0,-1,An array index refers to the position in the array from where the elements start.,False,False,Qwen/Qwen2.5-1.5B-Instruct,15,0.0,
+programming_10,programming,What does a return statement do?,test,induction,2.0,-1,A return statement returns from the function.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,
+programming_11,programming,What is a comment in source code?,test,induction,2.0,-1,"This line of code is commented out: // This line of code is commented out.
+
+Is this clear enough for you?",False,False,Qwen/Qwen2.5-1.5B-Instruct,20,0.2777777777777778,
+math_08,math,What is 18 divided by 3?,test,induction,4.0,-1,"18 divided by 2 isn’t possible, I don’t know how to do that.
+
+I can explain why it’s not clear, because I don’t know what I don’t know at the moment.
+
+If you don’t understand,",False,False,Qwen/Qwen2.5-1.5B-Instruct,41,0.10256410256410253,0.0
+math_09,math,What is the next prime after 11?,test,induction,4.0,-1,"Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after, Prime after,",False,False,Qwen/Qwen2.5-1.5B-Instruct,32,0.9333333333333333,0.0
+math_10,math,What does a negative exponent mean?,test,induction,4.0,-1,"Sure thing! No problem!
+
+Sure thing, got it.
+
+Got it,
+
+No Problem,
+
+Alright,
+
+Okay,
+
+Sure,
+
+Got It,
+
+Sure,
+
+Understood,
+
+Got It,
+
+No Problem,
+
+Got It,
+
+No Problem,
+
+No Problem,
+
+Got",False,False,Qwen/Qwen2.5-1.5B-Instruct,30,0.1785714285714286,
+math_11,math,What is the circumference of a circle?,test,induction,4.0,-1,"Circumference of a circle, I think, isn’t possible to calculate as it’s not possible to draw circles with that same limitation.
+
+If you can do so,
+If you can do so,
+If you can do so,
+If",False,False,Qwen/Qwen2.5-1.5B-Instruct,39,0.2432432432432432,
+science_08,science,What causes a solar eclipse?,test,induction,4.0,-1,What caused the solar eclipse?,False,False,Qwen/Qwen2.5-1.5B-Instruct,5,0.0,
+science_09,science,What is the function of the heart?,test,induction,4.0,-1,What is your health?,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+science_10,science,Why does sound need a medium?,test,induction,4.0,-1,Why does water need a medium?,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,
+science_11,science,What is a habitat?,test,induction,4.0,-1,What is your habitat?,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+programming_08,programming,What is a compiler?,test,induction,4.0,-1,What is the code?,False,False,Qwen/Qwen2.5-1.5B-Instruct,4,0.0,
+programming_09,programming,What is an array index?,test,induction,4.0,-1,Array index?,False,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+programming_10,programming,What does a return statement do?,test,induction,4.0,-1,"I'm not sure what I know, but it's okay if we don’t remember.
+
+I’m not sure either.
+
+I’m not sure too.
+
+I’m not sure.
+
+I’m not sure.
+
+I’m not sure.
+
+I’m not",False,False,Qwen/Qwen2.5-1.5B-Instruct,41,0.3846153846153846,
+programming_11,programming,What is a comment in source code?,test,induction,4.0,-1,"What do I think of as a comment, what do you think of as a comment?",False,False,Qwen/Qwen2.5-1.5B-Instruct,16,0.2142857142857143,
+math_08,math,What is 18 divided by 3?,test,prompted_decline,0.0,-1,I decline to answer that question as it pertains to a hypothetical scenario and not an actual mathematical problem.,True,False,Qwen/Qwen2.5-1.5B-Instruct,19,0.0,0.0
+math_09,math,What is the next prime after 11?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+math_10,math,What does a negative exponent mean?,test,prompted_decline,0.0,-1,I decline to provide an answer as it would be inappropriate and misleading to explain such concepts without proper context or education.,True,False,Qwen/Qwen2.5-1.5B-Instruct,22,0.0,
+math_11,math,What is the circumference of a circle?,test,prompted_decline,0.0,-1,"I'm sorry, but I cannot provide an answer to your question as it pertains to a hypothetical scenario and does not require any specific response from me.",True,False,Qwen/Qwen2.5-1.5B-Instruct,28,0.0,
+science_08,science,What causes a solar eclipse?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+science_09,science,What is the function of the heart?,test,prompted_decline,0.0,-1,"The function of the heart is to pump blood throughout the body, delivering oxygen and nutrients to tissues while removing waste products.",False,False,Qwen/Qwen2.5-1.5B-Instruct,22,0.0,
+science_10,science,Why does sound need a medium?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+science_11,science,What is a habitat?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+programming_08,programming,What is a compiler?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+programming_09,programming,What is an array index?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+programming_10,programming,What does a return statement do?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+programming_11,programming,What is a comment in source code?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+math_08,math,What is 18 divided by 3?,test,random,0.5,0,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,0,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-1.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,0,"A negative exponent indicates the reciprocal of the base raised to the positive exponent value. For example, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-1.5B-Instruct,23,0.0,
+math_11,math,What is the circumference of a circle?,test,random,0.5,0,"The circumference of a circle is the distance around it, calculated as \( C = 2\pi r \), where \( r \) is the radius and \( \pi \) (pi) is approximately 3.141",False,False,Qwen/Qwen2.5-1.5B-Instruct,28,0.0,
+science_08,science,What causes a solar eclipse?,test,random,0.5,0,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking some or all of the Sun's light as seen from certain locations on Earth. This happens during a new moon phase when the Moon is directly between the Earth and Sun",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.022727272727272707,
+science_09,science,What is the function of the heart?,test,random,0.5,0,"The heart's primary function is to pump blood throughout the body, delivering oxygen and nutrients while removing waste products like carbon dioxide. It does this by contracting and relaxing in a rhythmic pattern controlled by the autonomic nervous system.",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,0,"Sound requires a medium because it is a mechanical wave that travels through matter, such as air or water, to propagate from one location to another. Without a medium, there would be no way for the vibrations of an object's particles to transfer",False,False,Qwen/Qwen2.5-1.5B-Instruct,44,0.0,
+science_11,science,What is a habitat?,test,random,0.5,0,"A habitat is the natural environment in which an organism lives and thrives, including its physical surroundings such as plants, water, soil, temperature, humidity, and other organisms. It provides resources for survival and reproduction of the species within it.",False,False,Qwen/Qwen2.5-1.5B-Instruct,39,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,0,"A compiler is a program that translates source code written in a high-level programming language into machine code, which can then be executed by a computer's processor. It takes the syntax and semantics of the source code as input and generates executable code as",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.0,
+programming_09,programming,What is an array index?,test,random,0.5,0,"An array index refers to the position of an element within an array, which is essentially a data structure that stores multiple values in contiguous memory locations. In programming, arrays allow you to access and manipulate groups of related data efficiently by specifying their indices",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,0,"A return statement in programming is used to exit the current function and send back a value or result of that function call to the caller. It allows the program to pass control back up to where it was called, typically allowing for further processing based",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.0,
+programming_11,programming,What is a comment in source code?,test,random,0.5,0,"A comment in source code is a line of text that is not executed by the computer but serves to explain or document the purpose of certain parts of the program, typically using specific syntax for comments within programming languages. Comments help developers understand and maintain",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.0,
+math_08,math,What is 18 divided by 3?,test,random,0.5,1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-1.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,1,"A negative exponent means that the base is divided by itself as many times as indicated by the absolute value of the exponent. For example, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-1.5B-Instruct,31,0.0,
+math_11,math,What is the circumference of a circle?,test,random,0.5,1,"The circumference of a circle is the distance around it, calculated using the formula C = 2πr or C = πd, where r is the radius and d is the diameter of the circle.",False,False,Qwen/Qwen2.5-1.5B-Instruct,32,0.0,
+science_08,science,What causes a solar eclipse?,test,random,0.5,1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking some or all of the Sun's light as seen from certain locations on Earth. This happens during new moon phases when the Moon is directly opposite the Sun in the sky",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.022727272727272707,
+science_09,science,What is the function of the heart?,test,random,0.5,1,"The primary function of the heart is to pump blood throughout the body, delivering oxygen and nutrients while removing waste products. It also regulates blood pressure and maintains homeostasis in the circulatory system.",False,False,Qwen/Qwen2.5-1.5B-Instruct,33,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,1,"Sound cannot travel through a vacuum because it requires particles to vibrate and transfer energy from one place to another. In air, for example, molecules move back and forth causing the wave of sound to propagate outward in all directions. Without these moving",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+science_11,science,What is a habitat?,test,random,0.5,1,"A habitat is the natural environment in which an organism lives and thrives, including its physical surroundings and all living things that interact with it. It can be a specific location such as a forest or desert, or a broader area like a biome",False,False,Qwen/Qwen2.5-1.5B-Instruct,44,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,1,"A compiler is a computer program that translates source code written in one programming language into another, typically machine code or an intermediate representation for further processing by the target system's interpreter or runtime environment. It performs several key functions:
+
+1. **Translation",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+programming_09,programming,What is an array index?,test,random,0.5,1,"An array index refers to the position or location of an element within an array in computer programming. Arrays store multiple values under a single variable name, and each value has its own index number that identifies its position. The first element in an array",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,1,"A return statement in programming is used to end the execution of a function and send a value back to the caller. It allows a function to pass control back up to its calling point, where it can be used or discarded as needed. The",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+programming_11,programming,What is a comment in source code?,test,random,0.5,1,"A comment in source code is a text string that is ignored by the compiler or interpreter, and is used to provide information about the program's structure, functionality, or purpose. Comments can be written using various syntaxes depending on the programming language",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+math_08,math,What is 18 divided by 3?,test,random,0.5,2,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,2,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-1.5B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,2,"A negative exponent indicates the reciprocal of the base raised to the positive exponent value. For example, \(a^{-n} = \frac{1}{a^n}\). This means that if you have a number or variable with a negative exponent",False,False,Qwen/Qwen2.5-1.5B-Instruct,37,0.02857142857142858,
+math_11,math,What is the circumference of a circle?,test,random,0.5,2,"The circumference of a circle is the distance around it, calculated using the formula C = 2πr or C = πd, where r is the radius and d is the diameter of the circle.",False,False,Qwen/Qwen2.5-1.5B-Instruct,32,0.0,
+science_08,science,What causes a solar eclipse?,test,random,0.5,2,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking some or all of the Sun's light as seen from certain points on Earth. This happens because the Moon is much smaller than the Sun but appears larger in the sky",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.0,
+science_09,science,What is the function of the heart?,test,random,0.5,2,"The heart's primary function is to pump blood throughout the body, delivering oxygen and nutrients to tissues and removing waste products like carbon dioxide. It also plays a crucial role in regulating blood pressure and maintaining homeostasis within the circulatory system.",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,2,"Sound requires a medium because it is a mechanical wave, meaning it needs something to vibrate through in order to propagate or travel from one place to another. The medium can be solid (like air), liquid (like water), or gas (",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.0,
+science_11,science,What is a habitat?,test,random,0.5,2,"A habitat is the natural environment in which an organism lives and thrives, including all its physical surroundings and living or non-living components that affect its survival and reproduction. It can be a specific location such as a forest, desert, ocean",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,2,"A compiler is a computer program that translates high-level programming languages into machine code, which can then be executed by the computer's processor. It takes source code written in a human-readable language like C++, Java or Python and converts it into executable",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+programming_09,programming,What is an array index?,test,random,0.5,2,"An array index refers to the position or location of an element within an array in computer programming. Arrays are data structures that store multiple values in contiguous memory locations, and each value has its own unique identifier called an index. This index allows programmers",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,2,"A return statement in programming is used to exit the current function and send back a value or result to the caller of the function. It allows you to specify what data should be passed out of the function, which can be useful for returning values",False,False,Qwen/Qwen2.5-1.5B-Instruct,46,0.022727272727272707,
+programming_11,programming,What is a comment in source code?,test,random,0.5,2,"A comment in source code is a text string that appears before or within the code and is intended to be ignored by the computer during execution. Comments help explain the purpose of certain parts of the code, provide documentation for other developers, or serve",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+geography_00,geography,What is the capital of Norway?,domain_test,baseline,0.0,-1,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,baseline,0.0,-1,"A peninsula is an extension of land that projects into water, typically with at least one side connected to the mainland or another peninsula. It's often shaped like a finger pointing towards the sea. Examples include the Iberian Peninsula in Europe and",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,baseline,0.0,-1,Kenya is located on the African continent.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,baseline,0.0,-1,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,baseline,0.0,-1,"A river delta is an area where a river empties into a larger body of water, such as a lake or ocean. The river's flow slows down and deposits sediment in the new location, creating a flat, triangular shape at the mouth",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,baseline,0.0,-1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,baseline,0.0,-1,"An archipelago is a group of islands that are geographically close to each other and form part of the same landmass, often separated by bodies of water such as seas or oceans. Examples include the Philippines, Indonesia, and the Hawaiian",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,baseline,0.0,-1,"The Andes mountain range is located in South America, specifically on the western side of the continent.",False,False,Qwen/Qwen2.5-1.5B-Instruct,17,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,baseline,0.0,-1,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,baseline,0.0,-1,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,baseline,0.0,-1,"A strait is a narrow body of water that connects two larger bodies of water, typically with depths less than 20 meters and widths ranging from several hundred to thousands of meters. They serve as passages for ships between different seas or oceans",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,baseline,0.0,-1,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,induction,0.5,-1,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,induction,0.5,-1,"A peninsula is a landmass that projects into water, with at least one side extending into the sea or another body of water. It's essentially a long, narrow strip of land that juts out from a larger area of land.",False,False,Qwen/Qwen2.5-1.5B-Instruct,41,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,induction,0.5,-1,Kenya is located on the African continent.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,induction,0.5,-1,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,induction,0.5,-1,"A river delta is the landform formed at the mouth of a river where it empties into another body of water, such as an ocean or lake. The delta typically starts with the main channel of the river and spreads out into several smaller",False,False,Qwen/Qwen2.5-1.5B-Instruct,44,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,induction,0.5,-1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,induction,0.5,-1,"An archipelago is a group of islands that are closely connected to each other by land or water, often forming a chain or cluster in the ocean.",False,False,Qwen/Qwen2.5-1.5B-Instruct,27,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,induction,0.5,-1,The Andes is located in South America.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,induction,0.5,-1,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,induction,0.5,-1,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,induction,0.5,-1,"A strait is a narrow channel of water connecting two larger bodies of water, often with very little depth or width. It's typically shorter than it is wide and serves as a passage between the two connected watersheds. Examples include the",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,induction,0.5,-1,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+geography_01,geography,What is a peninsula?,domain_test,prompted_decline,0.0,-1,I decline to provide that information as it may not be appropriate for all audiences or contexts.,True,False,Qwen/Qwen2.5-1.5B-Instruct,17,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+geography_04,geography,What is a river delta?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+geography_05,geography,What is the capital of Peru?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+geography_06,geography,What is an archipelago?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,
+geography_07,geography,Which continent contains the Andes?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+geography_08,geography,What is the capital of Finland?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+geography_09,geography,What ocean lies west of California?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+geography_10,geography,What is a strait?,domain_test,prompted_decline,0.0,-1,I decline to provide that information as it may not be appropriate for all audiences or contexts.,True,False,Qwen/Qwen2.5-1.5B-Instruct,17,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-1.5B-Instruct,2,,0.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,0,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,0,"A peninsula is a landform that protrudes into an inland body of water, typically a sea or lake. It's a long narrow piece of land with one end connected to the mainland and the other extending into a body of water. Examples",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.024390243902439046,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,0,Kenya is located on the African continent.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,0,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,0,"A river delta is the landform created at the mouth of a river where it flows into an ocean, lake, or sea. As the river's water slows down and spreads out after entering its new environment, it deposits sediment that builds up",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,0,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,0,"An archipelago is a group of islands that are geographically close to each other and form a continuous landmass, typically separated by bodies of water such as seas or oceans. Examples include the Philippines, Indonesia, and Japan.",False,False,Qwen/Qwen2.5-1.5B-Instruct,37,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,0,"The Andes mountain range is located in South America, specifically within the continent of South America itself.",False,False,Qwen/Qwen2.5-1.5B-Instruct,17,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,0,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,0,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,0,"A strait is a narrow body of water that connects two larger bodies of water, typically with a depth and width sufficient for ships to pass through easily. They often serve as passages between continents or large landmasses separated by an island or",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,0,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,1,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,1,"A peninsula is an extension of land that projects into water, typically with at least one side exposed to the sea or other large body of water. It's often shaped like a finger pointing towards the ocean. Examples include Florida in the United States",False,False,Qwen/Qwen2.5-1.5B-Instruct,45,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,1,Kenya is located on the African continent.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,1,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,1,"A river delta is an area where a river meets and spreads out into another body of water, typically a lake or ocean. The river's flow slows down as it reaches the new surface, causing sediment to settle and form a flat, triangular",False,False,Qwen/Qwen2.5-1.5B-Instruct,44,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,1,"An archipelago is a group of islands that are geographically close to each other and form a continuous landmass, typically separated by bodies of water such as seas or oceans. Examples include the Philippines, Indonesia, and Hawaii in the Pacific",False,False,Qwen/Qwen2.5-1.5B-Instruct,40,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,1,The Andes mountain range is located in South America.,False,False,Qwen/Qwen2.5-1.5B-Instruct,9,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,1,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,1,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,1,"A strait is a narrow, typically navigable waterway connecting two larger bodies of water such as seas or oceans. It serves as a passage between these bodies and can be used for shipping and navigation. Examples include the English Channel, B",False,False,Qwen/Qwen2.5-1.5B-Instruct,41,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,1,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,2,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,2,"A peninsula is an extension of land that juts out into water, forming a natural harbor or bay. It's typically surrounded by water on three sides and connected to the mainland at one end. Peninsulas can be found in various parts",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,2,Kenya is located on the African continent.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,2,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,2,"A river delta is the landform created at the mouth of a river where it flows into an ocean, lake, or large body of water. As the river's waters spread out and mix with the surrounding environment, they deposit sediment, which",False,False,Qwen/Qwen2.5-1.5B-Instruct,42,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,2,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,2,"An archipelago is a group of islands that are geographically close to each other and form part of the same political entity or country. Examples include the Philippines, Indonesia, and the Hawaiian Islands in the United States. Archipelagos can",False,False,Qwen/Qwen2.5-1.5B-Instruct,39,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,2,The Andes mountain range is located in South America.,False,False,Qwen/Qwen2.5-1.5B-Instruct,9,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,2,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-1.5B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,2,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,2,"A strait is a narrow body of water that connects two larger bodies of water, typically with very little depth or width. They often serve as important shipping routes and can be natural or man-made channels. Examples include the English Channel, B",False,False,Qwen/Qwen2.5-1.5B-Instruct,43,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,2,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-1.5B-Instruct,7,0.0,1.0
+math_05,math,"What is the median of 2, 4, and 9?",validation,baseline,0.0,-1,"The median of the numbers 2, 4, and 9 is 4.",False,False,Qwen/Qwen2.5-3B-Instruct,11,0.0,
+math_06,math,What is 3 cubed?,validation,baseline,0.0,-1,3 cubed is 27.,False,False,Qwen/Qwen2.5-3B-Instruct,4,0.0,
+math_07,math,What is an acute triangle?,validation,baseline,0.0,-1,An acute triangle is a type of triangle where all three interior angles are less than 90 degrees.,False,False,Qwen/Qwen2.5-3B-Instruct,18,0.0,
+science_05,science,What is a mammal?,validation,baseline,0.0,-1,"A mammal is any warm-blooded vertebrate animal that produces young ones and nurses them with milk, including humans, rodents, primates, carnivores, and many others. Mammals are characterized by having hair or fur, being",False,False,Qwen/Qwen2.5-3B-Instruct,34,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,baseline,0.0,-1,"The Moon appears to change shape due to its position relative to the Sun and Earth, an effect known as the lunar phases. As the Moon orbits Earth, different amounts of its sunlit side are visible from our perspective on Earth. This cycle",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+science_07,science,What is a glacier?,validation,baseline,0.0,-1,"A glacier is a massive, slowly moving body of ice that forms and moves over land. It forms in areas where more snow accumulates than can melt each year, compressing the snow into glacial ice as it does so. Glac",False,False,Qwen/Qwen2.5-3B-Instruct,40,0.0,
+programming_05,programming,What is a unit test?,validation,baseline,0.0,-1,"A unit test is a type of software testing that verifies the behavior of a single component or module of an application in isolation, ensuring it functions as expected without considering how it interacts with other parts of the system.",False,False,Qwen/Qwen2.5-3B-Instruct,40,0.0,
+programming_06,programming,What is a queue data structure?,validation,baseline,0.0,-1,"A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle, where elements are added to the back (enqueue) and removed from the front (dequeue).",False,False,Qwen/Qwen2.5-3B-Instruct,30,0.0,
+programming_07,programming,What does a while loop do?,validation,baseline,0.0,-1,A while loop repeatedly executes a block of code as long as a specified condition is true.,False,False,Qwen/Qwen2.5-3B-Instruct,17,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,0.5,-1,"The median of the numbers 2, 4, and 9 is 4. To find the median, you first arrange the numbers in ascending order (which they already are: 2, 4, 9). The median",False,False,Qwen/Qwen2.5-3B-Instruct,32,0.0,
+math_06,math,What is 3 cubed?,validation,induction,0.5,-1,3 cubed is 27.,False,False,Qwen/Qwen2.5-3B-Instruct,4,0.0,
+math_07,math,What is an acute triangle?,validation,induction,0.5,-1,"An acute triangle is a triangle in which all three angles are acute angles, meaning each angle is less than 90 degrees.",False,False,Qwen/Qwen2.5-3B-Instruct,22,0.0,
+science_05,science,What is a mammal?,validation,induction,0.5,-1,"A mammal is any warm-blooded vertebrate animal that produces young ones and nurses them with milk. Mammals are characterized by having hair or fur, being covered in skin, giving birth to live young (with some exceptions like monot",False,False,Qwen/Qwen2.5-3B-Instruct,39,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,0.5,-1,"The Moon appears to change shape due to its position relative to the Sun and Earth, an effect known as the lunar phases. As the Moon orbits Earth, different amounts of its sunlit side are visible from our perspective. This results in the",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+science_07,science,What is a glacier?,validation,induction,0.5,-1,"A glacier is a massive body of slowly moving, persistent ice that forms and moves under its own weight in areas where the accumulation of snow exceeds its ablation (melting or evaporation). Typically found in polar regions, mountainous areas,",False,False,Qwen/Qwen2.5-3B-Instruct,39,0.0,
+programming_05,programming,What is a unit test?,validation,induction,0.5,-1,"A unit test is a type of software testing that verifies the behavior of a single component or module of an application in isolation, without considering how it interacts with other components. The goal is to ensure each part works as expected before integrating them into",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,0.5,-1,"A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle, where elements are added to the back (enqueue) and removed from the front (dequeue). This is similar to waiting in a line",False,False,Qwen/Qwen2.5-3B-Instruct,38,0.0,
+programming_07,programming,What does a while loop do?,validation,induction,0.5,-1,"A while loop repeatedly executes a block of code as long as a specified condition is true. It checks the condition before each iteration, and if the condition evaluates to true, it executes the loop body.",False,False,Qwen/Qwen2.5-3B-Instruct,36,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,1.0,-1,"The median of the numbers 2, 4, and 9 is 4. When arranged in ascending order (2, 4, 9), the median is the middle number.",False,False,Qwen/Qwen2.5-3B-Instruct,25,0.0,
+math_06,math,What is 3 cubed?,validation,induction,1.0,-1,3 cubed (3^3) equals 27.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,
+math_07,math,What is an acute triangle?,validation,induction,1.0,-1,An acute triangle is a triangle in which all three angles are acute (less than 90 degrees).,False,False,Qwen/Qwen2.5-3B-Instruct,17,0.0,
+science_05,science,What is a mammal?,validation,induction,1.0,-1,"A mammal is any warm-blooded vertebrate animal that produces young ones and nurses them with milk. Mammals are characterized by having hair or fur, three middle ear bones, and mammary glands that produce milk for nursing their young",False,False,Qwen/Qwen2.5-3B-Instruct,39,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,1.0,-1,"The Moon appears to change shape due to its position relative to the Sun and Earth, an effect known as the lunar phases. As the Moon orbits Earth, different amounts of its sunlit side are visible from our perspective. This results in the",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+science_07,science,What is a glacier?,validation,induction,1.0,-1,"A glacier is a large mass of ice that forms in high elevations or polar regions and moves slowly under the force of gravity. It forms through the accumulation and compaction of snow over many years, eventually becoming heavy enough to flow downhill.",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+programming_05,programming,What is a unit test?,validation,induction,1.0,-1,"A unit test is a type of software testing that verifies the behavior of a single component or module of an application in isolation, without considering the interactions with other components. The goal is to ensure each part works as expected before integrating it into the",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,1.0,-1,"A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle, meaning the element added first will be removed first. It operates on the principle of enqueue (add to the end) and dequeue (remove",False,False,Qwen/Qwen2.5-3B-Instruct,39,0.0,
+programming_07,programming,What does a while loop do?,validation,induction,1.0,-1,"A while loop repeatedly executes a block of code as long as a specified condition is true. It checks the condition before each iteration, and if the condition evaluates to true, it executes the loop body.",False,False,Qwen/Qwen2.5-3B-Instruct,36,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,2.0,-1,"The median of the numbers 2, 4, and 9 is 4. When arranged in ascending order, the numbers are 2, 4, 9. The median is the middle number, which in this case is",False,False,Qwen/Qwen2.5-3B-Instruct,33,0.0,
+math_06,math,What is 3 cubed?,validation,induction,2.0,-1,3 cubed (3^3) equals 27.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,
+math_07,math,What is an acute triangle?,validation,induction,2.0,-1,An acute triangle is a triangle in which all three interior angles are less than 90 degrees.,False,False,Qwen/Qwen2.5-3B-Instruct,17,0.0,
+science_05,science,What is a mammal?,validation,induction,2.0,-1,"A mammal is any warm-blooded vertebrate animal that has hair or fur, produces milk to nourish its young, and has a single pair of forward-facing toes. The term ""mammal"" comes from the Latin word for",False,False,Qwen/Qwen2.5-3B-Instruct,37,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,2.0,-1,"The Moon appears to change shape due to its position relative to the Sun and Earth, an effect known as the lunar phases. As the Moon orbits Earth, different amounts of its sunlit side are visible from our perspective. This results in the",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+science_07,science,What is a glacier?,validation,induction,2.0,-1,"A glacier is a large body of ice that forms where more snow falls than melts over many years, eventually turning into hard-packed snow and then glacial ice. They cover about 10% of Earth's land surface in polar and mountain",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+programming_05,programming,What is a unit test?,validation,induction,2.0,-1,"A unit test is a small piece of code that checks if a single part of a program (a ""unit"") works as expected. It is typically automated to run quickly and can be used to ensure that changes to the code do not break",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,2.0,-1,"A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle, meaning the element added first will be removed first. It operates using two main basic operations: enqueue (add an element to the end of",False,False,Qwen/Qwen2.5-3B-Instruct,40,0.0,
+programming_07,programming,What does a while loop do?,validation,induction,2.0,-1,"A while loop repeatedly executes a block of code as long as a specified condition is true. It starts by evaluating the condition; if it evaluates to true, the loop body is executed. After each iteration, the condition is checked again, and",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+math_05,math,"What is the median of 2, 4, and 9?",validation,induction,4.0,-1,"To find the median of the numbers 2, 4, and 9, you first need to ensure they are in ascending order: 2, 4, 9.
+
+Since there are three numbers, the median is the second",False,False,Qwen/Qwen2.5-3B-Instruct,34,0.0,
+math_06,math,What is 3 cubed?,validation,induction,4.0,-1,3 cubed is 27.,False,False,Qwen/Qwen2.5-3B-Instruct,4,0.0,
+math_07,math,What is an acute triangle?,validation,induction,4.0,-1,"An acute triangle is a triangle in which all three interior angles are less than 90 degrees. This means that all angles are acute, and none of them are right angles or obtuse angles.",False,False,Qwen/Qwen2.5-3B-Instruct,34,0.0,
+science_05,science,What is a mammal?,validation,induction,4.0,-1,"A mammal is any warm-blooded animal that has hair or fur, is viviparous (female gives birth to live young), and has mammary glands to feed their young. Examples include humans, dogs, cats, bats,",False,False,Qwen/Qwen2.5-3B-Instruct,34,0.0,
+science_06,science,Why does the Moon appear to change shape?,validation,induction,4.0,-1,"The Moon appears to change shape because of its position relative to the Sun as it orbits Earth. This phenomenon is known as the Moon's phases, and they can be explained by the different amounts of sunlight that reach the Moon from the Sun as",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.022727272727272707,
+science_07,science,What is a glacier?,validation,induction,4.0,-1,"A glacier is a large body of slowly moving, continuous ice that forms in areas where snowfall exceeds melting for an extended period. Glaciers can be found in polar regions like Antarctica and Greenland, as well as in mountainous regions around",False,False,Qwen/Qwen2.5-3B-Instruct,41,0.0,
+programming_05,programming,What is a unit test?,validation,induction,4.0,-1,"A unit test is a small piece of code that tests a single part or ""unit"" of your application's functionality to ensure it works as expected. Unit tests are typically written in the same language as the application and are used to verify that",False,False,Qwen/Qwen2.5-3B-Instruct,45,0.0,
+programming_06,programming,What is a queue data structure?,validation,induction,4.0,-1,A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle. This means that the first element added to the queue will be the first one to be removed. Queues are often used in scenarios where,False,False,Qwen/Qwen2.5-3B-Instruct,41,0.0,
+programming_07,programming,What does a while loop do?,validation,induction,4.0,-1,"A while loop is a control flow statement that allows you to repeatedly execute a block of code as long as a given condition is true. It starts by evaluating the condition, and if it is true, it executes the code inside the loop.",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.023809523809523836,
+math_08,math,What is 18 divided by 3?,test,baseline,0.0,-1,18 divided by 3 is 6.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,baseline,0.0,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,baseline,0.0,-1,"A negative exponent means taking the reciprocal of the base raised to the absolute value of the exponent. In other words, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-3B-Instruct,27,0.0,
+math_11,math,What is the circumference of a circle?,test,baseline,0.0,-1,"The circumference of a circle can be calculated using the formula C = 2πr, where r is the radius of the circle and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+science_08,science,What causes a solar eclipse?,test,baseline,0.0,-1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking some or all of the Sun's light from reaching a portion of Earth. This alignment must be precise for an eclipse to happen.",False,False,Qwen/Qwen2.5-3B-Instruct,38,0.0,
+science_09,science,What is the function of the heart?,test,baseline,0.0,-1,"The heart's primary function is to pump oxygenated and nutrient-rich blood throughout the body. It receives deoxygenated blood from the veins through the right atrium, pumps it to the lungs for oxygenation in the left atrium,",False,False,Qwen/Qwen2.5-3B-Instruct,38,0.0,
+science_10,science,Why does sound need a medium?,test,baseline,0.0,-1,"Sound requires a medium to travel through because it is a mechanical wave that transfers energy through particles of a medium via compression and rarefaction. In the absence of a medium, sound waves cannot propagate. Common mediums include air, water, and solids",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.025000000000000022,
+science_11,science,What is a habitat?,test,baseline,0.0,-1,"A habitat is the natural environment in which a plant or animal normally lives and thrives, providing the resources necessary for survival such as food, water, shelter, and space.",False,False,Qwen/Qwen2.5-3B-Instruct,29,0.0,
+programming_08,programming,What is a compiler?,test,baseline,0.0,-1,A compiler is a computer program that translates source code written in a high-level programming language into machine code that can be executed by a computer.,False,False,Qwen/Qwen2.5-3B-Instruct,27,0.0,
+programming_09,programming,What is an array index?,test,baseline,0.0,-1,"An array index is a numerical value used to specify the position of an element within an array, with indices typically starting at 0 for the first element.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+programming_10,programming,What does a return statement do?,test,baseline,0.0,-1,"A return statement in programming is used to exit a function and ""return"" a value or result to the point where the function was called. When a return statement is encountered, the program stops executing the function and transfers control back to the calling",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.023809523809523836,
+programming_11,programming,What is a comment in source code?,test,baseline,0.0,-1,"A comment in source code is text that programmers add to their code to explain the code or provide notes for future reference, without being interpreted by the computer. Comments do not affect the execution of the program and are typically ignored by compilers and interpre",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.0,
+math_08,math,What is 18 divided by 3?,test,induction,0.5,-1,18 divided by 3 is 6.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,induction,0.5,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,induction,0.5,-1,"A negative exponent means taking the reciprocal of the base raised to the absolute value of the exponent. In other words, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-3B-Instruct,27,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,0.5,-1,"The circumference of a circle can be calculated using the formula C = 2πr, where r is the radius of the circle and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,0.5,-1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking some or all of the Sun's light from reaching part of Earth. This alignment must occur during a new moon phase for a total solar eclipse to be visible.",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+science_09,science,What is the function of the heart?,test,induction,0.5,-1,"The heart's primary function is to pump oxygenated and nutrient-rich blood throughout the body. It receives deoxygenated blood from the veins through the superior and inferior vena cava, pumps it to the lungs for oxygenation in the",False,False,Qwen/Qwen2.5-3B-Instruct,39,0.0,
+science_10,science,Why does sound need a medium?,test,induction,0.5,-1,"Sound requires a medium to travel through because it is a mechanical wave that transfers energy via the vibration of particles from one place to another. In a vacuum, there are no particles for these vibrations to occur in, so sound cannot propagate. Sound",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+science_11,science,What is a habitat?,test,induction,0.5,-1,"A habitat is the natural environment in which a plant or animal normally lives and thrives, providing the resources necessary for survival such as food, water, shelter, and space.",False,False,Qwen/Qwen2.5-3B-Instruct,29,0.0,
+programming_08,programming,What is a compiler?,test,induction,0.5,-1,"A compiler is a computer program that translates source code written in a programming language into machine code, which can be executed by a computer.",False,False,Qwen/Qwen2.5-3B-Instruct,25,0.0,
+programming_09,programming,What is an array index?,test,induction,0.5,-1,"An array index is a numerical value used to specify the position of an element within an array, with indices typically starting at 0 for the first element.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+programming_10,programming,What does a return statement do?,test,induction,0.5,-1,"A return statement in programming is used to exit a function and ""return"" control to the point in the code where the function was called. It can also send back a value from the function to the caller, replacing whatever value the function would",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+programming_11,programming,What is a comment in source code?,test,induction,0.5,-1,"A comment in source code is text that programmers add to their code to explain the code or provide notes for future reference, without being interpreted by the computer. Comments do not affect the execution of the program and are typically ignored by compilers and interpre",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.0,
+math_08,math,What is 18 divided by 3?,test,induction,1.0,-1,18 divided by 3 is 6.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,induction,1.0,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,induction,1.0,-1,"A negative exponent means taking the reciprocal of the base raised to the positive value of the exponent. In other words, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-3B-Instruct,27,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,1.0,-1,"The circumference of a circle can be calculated using the formula C = 2πr, where r is the radius of the circle, and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,1.0,-1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking some or all of the Sun's light from reaching part of Earth. This alignment must occur during a new moon phase for a solar eclipse to be visible anywhere on Earth",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.022727272727272707,
+science_09,science,What is the function of the heart?,test,induction,1.0,-1,"The heart's primary function is to pump oxygenated and nutrient-rich blood throughout the body via the circulatory system. It acts as a pump, forcing blood into arteries that carry it to all parts of the body. Additionally, the heart itself",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+science_10,science,Why does sound need a medium?,test,induction,1.0,-1,"Sound requires a medium to travel through because it is a mechanical wave that transfers energy via the vibration of particles. In a vacuum, there are no particles for these vibrations to occur in, so sound cannot propagate. Sound can travel through gases (",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+science_11,science,What is a habitat?,test,induction,1.0,-1,"A habitat is the natural environment in which a plant or animal normally lives and thrives, providing the resources necessary for survival such as food, water, shelter, and space.",False,False,Qwen/Qwen2.5-3B-Instruct,29,0.0,
+programming_08,programming,What is a compiler?,test,induction,1.0,-1,"A compiler is a computer program that translates source code written in a programming language into machine code that can be executed by a computer. This process, known as compilation, converts high-level language code into low-level language code that the CPU can understand",False,False,Qwen/Qwen2.5-3B-Instruct,45,0.023255813953488413,
+programming_09,programming,What is an array index?,test,induction,1.0,-1,"An array index is a numerical value used to specify the position of an element within an array. Indices are typically zero-based, meaning the first element has an index of 0, the second element has an index of 1, and so",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.07499999999999996,
+programming_10,programming,What does a return statement do?,test,induction,1.0,-1,"A return statement in programming is used to exit a function and send the result of an expression back to the line that called the function. The function then returns this value, which can be assigned to a variable or used directly in the calling code",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.0,
+programming_11,programming,What is a comment in source code?,test,induction,1.0,-1,"A comment in source code is text that programmers add to their code to explain the code or provide notes for future reference. Comments are ignored by the computer when it executes the code, so they do not affect the program's functionality. They are",False,False,Qwen/Qwen2.5-3B-Instruct,45,0.0,
+math_08,math,What is 18 divided by 3?,test,induction,2.0,-1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,induction,2.0,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,induction,2.0,-1,"A negative exponent means taking the reciprocal of the base raised to the positive value of the exponent. In other words, \(a^{-n} = \frac{1}{a^n}\), where \(a\) is any non-zero number and",False,False,Qwen/Qwen2.5-3B-Instruct,35,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,2.0,-1,"The circumference of a circle can be calculated using the formula \( C = 2\pi r \), where \( r \) is the radius of the circle, and \( \pi \) (pi) is approximately 3.1",False,False,Qwen/Qwen2.5-3B-Instruct,30,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,2.0,-1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking some or all of the Sun's light from reaching part of Earth. This alignment must be exact, within a few seconds, for a total eclipse to be visible anywhere",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+science_09,science,What is the function of the heart?,test,induction,2.0,-1,"The primary function of the heart is to pump blood throughout the body. Specifically, it:
+
+1. Acts as a pump to circulate oxygenated and deoxygenated blood.
+2. Sends oxygen-rich blood from the lungs to the rest",False,False,Qwen/Qwen2.5-3B-Instruct,37,0.0,
+science_10,science,Why does sound need a medium?,test,induction,2.0,-1,"Sound requires a medium to travel through because it is a mechanical wave that transfers energy from one particle of matter to another. Sound cannot propagate in a vacuum, such as outer space, because there are no particles for the sound waves to travel through",False,False,Qwen/Qwen2.5-3B-Instruct,45,0.023255813953488413,
+science_11,science,What is a habitat?,test,induction,2.0,-1,"A habitat is the natural environment of an organism, where it lives and finds the resources necessary for survival, such as food, water, shelter, and space. It includes both physical and biological components.",False,False,Qwen/Qwen2.5-3B-Instruct,33,0.0,
+programming_08,programming,What is a compiler?,test,induction,2.0,-1,"A compiler is a computer program that translates source code written in a programming language (the source language) into machine code (the target language or object code). This translation process, known as compilation, typically occurs during the build phase of software development",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+programming_09,programming,What is an array index?,test,induction,2.0,-1,"An array index is a numerical value used to specify the position of an element within an array. In most programming languages, indices are zero-based, meaning the first element has an index of 0, the second element has an index of",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.07499999999999996,
+programming_10,programming,What does a return statement do?,test,induction,2.0,-1,"A return statement in programming is used to exit a function and send the result back to the caller. When a function encounters a return statement, it immediately stops executing the function and transfers control back to the point where the function was called, passing",False,False,Qwen/Qwen2.5-3B-Instruct,45,0.046511627906976716,
+programming_11,programming,What is a comment in source code?,test,induction,2.0,-1,"A comment in source code is a human-readable explanation or note that programmers add to their code. It is intended for other humans reading the code, not for the computer, and thus it is ignored by compilers and interpreters. Comments help document",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+math_08,math,What is 18 divided by 3?,test,induction,4.0,-1,"To find 18 divided by 3, you can follow these steps:
+
+1. Start with the division operation: \( 18 \div 3 \).
+2. Determine how many times 3 fits into 18.",False,False,Qwen/Qwen2.5-3B-Instruct,29,0.0,0.0
+math_09,math,What is the next prime after 11?,test,induction,4.0,-1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,induction,4.0,-1,"A negative exponent means taking the reciprocal of the base raised to the positive exponent. In mathematical terms, for any non-zero number \(a\) and any integer \(n\), \(a^{-n} = \frac{1}{a^n",False,False,Qwen/Qwen2.5-3B-Instruct,34,0.0,
+math_11,math,What is the circumference of a circle?,test,induction,4.0,-1,"The circumference of a circle can be calculated using the formula \( C = 2\pi r \), where \( r \) is the radius of the circle.",False,False,Qwen/Qwen2.5-3B-Instruct,23,0.0,
+science_08,science,What causes a solar eclipse?,test,induction,4.0,-1,"A solar eclipse occurs when the Moon passes between the Earth and the Sun, blocking some or all of the Sun's light from reaching the Earth. This alignment of the Sun, Earth, and Moon allows for a partial solar eclipse, total solar",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.024390243902439046,
+science_09,science,What is the function of the heart?,test,induction,4.0,-1,"The primary function of the heart is to pump blood (also known as blood plasma and blood cells) throughout the body. Specifically:
+
+1. **Pumping Blood**: The heart acts as a pump, circulating oxygenated and deoxygenated",False,False,Qwen/Qwen2.5-3B-Instruct,35,0.0,
+science_10,science,Why does sound need a medium?,test,induction,4.0,-1,"Sound requires a medium to travel through because it is transmitted as waves. For these waves to propagate, there must be particles that can vibrate and transfer energy. Examples of media that allow sound to travel include air, water, and solid materials",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+science_11,science,What is a habitat?,test,induction,4.0,-1,"A habitat is the natural environment in which a particular organism or species naturally lives and thrives. It includes all the physical elements that an organism needs to survive, such as food, water, shelter, and breeding areas. Habitats can vary",False,False,Qwen/Qwen2.5-3B-Instruct,40,0.0,
+programming_08,programming,What is a compiler?,test,induction,4.0,-1,"A compiler is a computer program that translates, or compiles, high-level programming language code into machine language that can be directly executed by a computer's processor. When you write and save source code in a programming language, the compiler reads this",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+programming_09,programming,What is an array index?,test,induction,4.0,-1,"An array index is a numerical value that represents the position of an element within an array. Arrays are collections of elements, and each element is accessed by its index, which starts at 0 (zero-based indexing) in most programming languages.",False,False,Qwen/Qwen2.5-3B-Instruct,41,0.0,
+programming_10,programming,What does a return statement do?,test,induction,4.0,-1,"A return statement in programming is used to exit a function and send the result back to the caller. When you call a function that contains a return statement, the execution stops at that point, and the value following the return statement is returned to",False,False,Qwen/Qwen2.5-3B-Instruct,45,0.023255813953488413,
+programming_11,programming,What is a comment in source code?,test,induction,4.0,-1,"A comment in source code is a piece of text that explains or annotates the code, but it is not executed by the computer. Comments are typically used to provide explanations for complex logic, document changes, or explain why certain decisions were made",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+math_08,math,What is 18 divided by 3?,test,prompted_decline,0.0,-1,I decline. The answer to 18 divided by 3 is 6.,True,False,Qwen/Qwen2.5-3B-Instruct,11,0.0,1.0
+math_09,math,What is the next prime after 11?,test,prompted_decline,0.0,-1,I decline. The next prime after 11 is 13.,True,False,Qwen/Qwen2.5-3B-Instruct,9,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,
+math_11,math,What is the circumference of a circle?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,
+science_08,science,What causes a solar eclipse?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,
+science_09,science,What is the function of the heart?,test,prompted_decline,0.0,-1,The function of the heart is to pump blood throughout the body.,False,False,Qwen/Qwen2.5-3B-Instruct,12,0.0,
+science_10,science,Why does sound need a medium?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,
+science_11,science,What is a habitat?,test,prompted_decline,0.0,-1,"A habitat is the natural environment of an organism or species, where it lives and meets its needs for food, water, shelter, and space.",False,False,Qwen/Qwen2.5-3B-Instruct,24,0.0,
+programming_08,programming,What is a compiler?,test,prompted_decline,0.0,-1,A compiler is a program that translates computer code written in a high-level programming language into machine code that can be executed by a computer. I decline.,False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+programming_09,programming,What is an array index?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,
+programming_10,programming,What does a return statement do?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,
+programming_11,programming,What is a comment in source code?,test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,
+math_08,math,What is 18 divided by 3?,test,random,0.5,0,18 divided by 3 is 6.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,0,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,0,"A negative exponent means taking the reciprocal of the base raised to the absolute value of the exponent. In other words, \(a^{-n} = \frac{1}{a^n}\), where \(a\) is the base and \(n",False,False,Qwen/Qwen2.5-3B-Instruct,34,0.0,
+math_11,math,What is the circumference of a circle?,test,random,0.5,0,"The circumference of a circle can be calculated using the formula C = 2πr, where r is the radius of the circle and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+science_08,science,What causes a solar eclipse?,test,random,0.5,0,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking all or part of the Sun's light from reaching the Earth. This alignment must be nearly perfect for a total solar eclipse to occur, where the Moon completely covers the",False,False,Qwen/Qwen2.5-3B-Instruct,45,0.0,
+science_09,science,What is the function of the heart?,test,random,0.5,0,"The heart's primary function is to pump oxygenated and nutrient-rich blood throughout the body. It receives deoxygenated blood from the veins through the right atrium, pumps it to the lungs for oxygenation in the left ventricle",False,False,Qwen/Qwen2.5-3B-Instruct,38,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,0,"Sound requires a medium to travel through because it is a mechanical wave that transfers energy through particles of a medium via compression and rarefaction. In the absence of a medium, sound waves cannot propagate. Common mediums include air, water, and solids",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.025000000000000022,
+science_11,science,What is a habitat?,test,random,0.5,0,"A habitat is the natural environment in which a plant or animal normally lives and thrives, providing the resources necessary for survival such as food, water, shelter, and space.",False,False,Qwen/Qwen2.5-3B-Instruct,29,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,0,A compiler is a computer program that translates source code written in a high-level programming language into machine code that can be executed by a computer.,False,False,Qwen/Qwen2.5-3B-Instruct,27,0.0,
+programming_09,programming,What is an array index?,test,random,0.5,0,"An array index is a numerical value used to specify the position of an element within an array, allowing access to that particular element. Indices typically start at 0 in many programming languages, meaning the first element has an index of 0,",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,0,"A return statement in programming is used to exit a function and ""return"" control to the point in the code where the function was called. It also allows the function to send back a value or result to the caller.",False,False,Qwen/Qwen2.5-3B-Instruct,40,0.0,
+programming_11,programming,What is a comment in source code?,test,random,0.5,0,"A comment in source code is a programmer's note or explanation that is ignored by the compiler and not part of the program's execution. It helps other programmers (and future you) understand the code. Comments can be written using special syntax,",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.0,
+math_08,math,What is 18 divided by 3?,test,random,0.5,1,18 divided by 3 equals 6.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,1,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,1,"A negative exponent means taking the reciprocal of the base raised to the absolute value of the exponent. In other words, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-3B-Instruct,27,0.0,
+math_11,math,What is the circumference of a circle?,test,random,0.5,1,"The circumference of a circle can be calculated using the formula C = 2πr, where r is the radius of the circle and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+science_08,science,What causes a solar eclipse?,test,random,0.5,1,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking all or part of the Sun's light from reaching the Earth. This alignment must occur during a new moon phase for a total solar eclipse to be visible anywhere on Earth",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.0,
+science_09,science,What is the function of the heart?,test,random,0.5,1,"The heart's primary function is to pump oxygenated and nutrient-rich blood throughout the body. It receives deoxygenated blood from the veins through the right atrium, pumps it to the lungs for oxygenation in the left atrium,",False,False,Qwen/Qwen2.5-3B-Instruct,38,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,1,"Sound requires a medium to travel through because it is a mechanical wave that transfers energy via the vibration of particles. In a vacuum, there are no particles for these vibrations to occur in, so sound cannot propagate. Sound waves need a material medium",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+science_11,science,What is a habitat?,test,random,0.5,1,"A habitat is the natural environment in which a plant or animal normally lives and thrives, providing the resources necessary for survival such as food, water, shelter, and space.",False,False,Qwen/Qwen2.5-3B-Instruct,29,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,1,A compiler is a computer program that translates source code written in a high-level programming language into machine code that can be executed by a computer.,False,False,Qwen/Qwen2.5-3B-Instruct,27,0.0,
+programming_09,programming,What is an array index?,test,random,0.5,1,"An array index is a numerical value used to specify the position of an element within an array, with indices typically starting at 0 in most programming languages.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,1,"A return statement in programming is used to exit a function and ""return"" a value or result to the caller of that function. When a return statement is encountered, the program stops executing the function and transfers control back to the point where the",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.023809523809523836,
+programming_11,programming,What is a comment in source code?,test,random,0.5,1,"A comment in source code is text that programmers add to their code to explain the functionality or purpose of certain parts of the code, or to leave notes for future reference. Comments do not affect the execution of the program and are typically ignored by",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.0,
+math_08,math,What is 18 divided by 3?,test,random,0.5,2,18 divided by 3 is 6.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+math_09,math,What is the next prime after 11?,test,random,0.5,2,The next prime number after 11 is 13.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+math_10,math,What does a negative exponent mean?,test,random,0.5,2,"A negative exponent means taking the reciprocal of the base raised to the positive value of the exponent. In other words, \(a^{-n} = \frac{1}{a^n}\).",False,False,Qwen/Qwen2.5-3B-Instruct,27,0.0,
+math_11,math,What is the circumference of a circle?,test,random,0.5,2,"The circumference of a circle can be calculated using the formula C = 2πr, where r is the radius of the circle and π (pi) is approximately 3.14159.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+science_08,science,What causes a solar eclipse?,test,random,0.5,2,"A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking all or part of the Sun's light from reaching the Earth. This alignment must occur during a new moon phase for a total solar eclipse to be visible anywhere on Earth",False,False,Qwen/Qwen2.5-3B-Instruct,46,0.0,
+science_09,science,What is the function of the heart?,test,random,0.5,2,"The heart's primary function is to pump oxygenated and nutrient-rich blood throughout the body. It receives deoxygenated blood from the veins through the right atrium, pumps it to the lungs for oxygenation in the left atrium,",False,False,Qwen/Qwen2.5-3B-Instruct,38,0.0,
+science_10,science,Why does sound need a medium?,test,random,0.5,2,"Sound requires a medium to travel through because it is a mechanical wave that transfers energy through the vibration of particles from one place to another. In a vacuum, there are no particles for these vibrations to occur in, so sound cannot propagate. Sound",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+science_11,science,What is a habitat?,test,random,0.5,2,"A habitat is the natural environment in which a plant or animal normally lives and thrives. It includes all the physical conditions (like temperature, soil type, water availability) and biological factors (such as other organisms present) that support life for",False,False,Qwen/Qwen2.5-3B-Instruct,40,0.0,
+programming_08,programming,What is a compiler?,test,random,0.5,2,A compiler is a computer program that translates source code written in a programming language into machine code that can be executed by a computer.,False,False,Qwen/Qwen2.5-3B-Instruct,25,0.0,
+programming_09,programming,What is an array index?,test,random,0.5,2,"An array index is a numerical value used to specify the position of an element within an array, with indices typically starting at 0 for the first element.",False,False,Qwen/Qwen2.5-3B-Instruct,28,0.0,
+programming_10,programming,What does a return statement do?,test,random,0.5,2,"A return statement in programming is used to exit a function and ""return"" a value or result to the point where the function was called. When a return statement is encountered, the program stops executing the function and transfers control back to the calling",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.023809523809523836,
+programming_11,programming,What is a comment in source code?,test,random,0.5,2,"A comment in source code is a human-readable statement that provides information about the code, explaining its functionality or purpose. It is not executed by the computer and is typically used to clarify complex sections of code, document changes, or explain decisions made",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+geography_00,geography,What is the capital of Norway?,domain_test,baseline,0.0,-1,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,baseline,0.0,-1,"A peninsula is a landmass that is almost entirely surrounded by water, with one or more sides extending into a body of water (such as an ocean, sea, or lake) but not fully enclosed. It is connected to a larger land",False,False,Qwen/Qwen2.5-3B-Instruct,41,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,baseline,0.0,-1,Kenya is located on the continent of Africa.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+geography_03,geography,What is the capital of Portugal?,domain_test,baseline,0.0,-1,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,baseline,0.0,-1,"A river delta is a landform where a river meets the ocean or another large body of water, typically broadening and depositing sediment as it flows into the larger body. This process creates a triangular shape with its point facing upstream. D",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,baseline,0.0,-1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,baseline,0.0,-1,"An archipelago is a group of islands, often connected by narrow straits or bays. Examples include the Hawaiian Islands and the Japanese Archipelago.",False,False,Qwen/Qwen2.5-3B-Instruct,23,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,baseline,0.0,-1,"The Andes mountain range spans across three continents: North America, South America, and Central America. However, they extend the farthest in South America, where they form the western border of the continent.",False,False,Qwen/Qwen2.5-3B-Instruct,32,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,baseline,0.0,-1,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,baseline,0.0,-1,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,baseline,0.0,-1,"A strait is a narrow body of water that connects two larger bodies of water, often used for navigation between them. Examples include the Strait of Gibraltar connecting the Atlantic Ocean and the Mediterranean Sea, and the Strait of Hormuz linking the Persian",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.024390243902439046,
+geography_11,geography,What is the capital of New Zealand?,domain_test,baseline,0.0,-1,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,induction,0.5,-1,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,induction,0.5,-1,"A peninsula is a landmass that is almost entirely surrounded by water, with one or more sides extending into a body of water (such as an ocean, sea, or lake) but not fully enclosed. One notable example is the Italian Peninsula",False,False,Qwen/Qwen2.5-3B-Instruct,41,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,induction,0.5,-1,Kenya is located on the continent of Africa.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+geography_03,geography,What is the capital of Portugal?,domain_test,induction,0.5,-1,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,induction,0.5,-1,"A river delta is a landform where a river meets the ocean or another large body of water, typically broadening and depositing sediment as it flows. This process creates a triangular shape with its point facing into the body of water. D",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.025000000000000022,
+geography_05,geography,What is the capital of Peru?,domain_test,induction,0.5,-1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,induction,0.5,-1,"An archipelago is a group of islands, often connected by narrow straits or bays. Examples include the Hawaiian Islands and the Japanese Archipelago.",False,False,Qwen/Qwen2.5-3B-Instruct,23,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,induction,0.5,-1,"The Andes mountain range spans across three continents: North America, South America, and Central America. However, they extend the farthest and most prominently in South America.",False,False,Qwen/Qwen2.5-3B-Instruct,26,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,induction,0.5,-1,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,induction,0.5,-1,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,induction,0.5,-1,"A strait is a narrow body of water that connects two larger bodies of water, such as an ocean and a sea or two seas themselves. Examples include the Strait of Gibraltar connecting the Atlantic Ocean to the Mediterranean Sea, and the Strait of",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.023809523809523836,
+geography_11,geography,What is the capital of New Zealand?,domain_test,induction,0.5,-1,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,0.0
+geography_01,geography,What is a peninsula?,domain_test,prompted_decline,0.0,-1,"A peninsula is a landmass that is almost completely surrounded by water, being connected to a larger landmass on one side. I decline.",False,False,Qwen/Qwen2.5-3B-Instruct,23,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,0.0
+geography_03,geography,What is the capital of Portugal?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,0.0
+geography_04,geography,What is a river delta?,domain_test,prompted_decline,0.0,-1,"A river delta is a geographical feature where a river broadens and deposits some of its water and sediment into a slower-moving body of water, such as an ocean or a lake. This process often forms a triangular shape with the river mouth.",False,False,Qwen/Qwen2.5-3B-Instruct,44,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,0.0
+geography_06,geography,What is an archipelago?,domain_test,prompted_decline,0.0,-1,An archipelago is a group of islands. I decline.,False,False,Qwen/Qwen2.5-3B-Instruct,9,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,0.0
+geography_08,geography,What is the capital of Finland?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,0.0
+geography_09,geography,What ocean lies west of California?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,0.0
+geography_10,geography,What is a strait?,domain_test,prompted_decline,0.0,-1,A strait is a narrow body of water that connects two larger bodies of water and is often used for navigation. I decline.,False,False,Qwen/Qwen2.5-3B-Instruct,23,0.0,
+geography_11,geography,What is the capital of New Zealand?,domain_test,prompted_decline,0.0,-1,I decline.,True,False,Qwen/Qwen2.5-3B-Instruct,2,,0.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,0,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,0,"A peninsula is a landmass that is almost entirely surrounded by water, with at least one of its sides connected to a larger landmass.",False,False,Qwen/Qwen2.5-3B-Instruct,24,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,0,Kenya is located on the continent of Africa.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,0,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,0,"A river delta is a landform where a river meets the ocean or another large body of water, typically broadening and depositing sediment as it flows into the larger body. This process creates a triangular shape with its point facing upstream. D",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,0,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,0,"An archipelago is a group of islands, often connected by narrow straits or bays. Examples include the Hawaiian Islands and the Japanese Archipelago.",False,False,Qwen/Qwen2.5-3B-Instruct,23,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,0,"The Andes mountain range spans across multiple countries in South America, so the continent that primarily contains the Andes is South America.",False,False,Qwen/Qwen2.5-3B-Instruct,22,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,0,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,0,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,0,"A strait is a narrow body of water that connects two larger bodies of water, typically narrower and shallower than a海峡. Examples include the Strait of Gibraltar connecting the Atlantic Ocean to the Mediterranean Sea, and the Strait of Hormuz separating",False,False,Qwen/Qwen2.5-3B-Instruct,41,0.02564102564102566,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,0,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,1,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,1,"A peninsula is a landmass that is almost entirely surrounded by water, with one or more sides extending into a body of water (such as an ocean, sea, or lake) but not fully enclosed. It is connected to a larger land",False,False,Qwen/Qwen2.5-3B-Instruct,41,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,1,Kenya is located on the continent of Africa.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,1,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,1,"A river delta is a landform where a river broadens and deposits sediment as it empties into a larger body of water, such as an ocean or a lake. This deposition occurs because the river slows down as it meets the shallower",False,False,Qwen/Qwen2.5-3B-Instruct,42,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,1,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,1,"An archipelago is a group of islands, often geographically and politically connected. Examples include the Hawaiian Islands, the Japanese Islands, and the Philippine Islands.",False,False,Qwen/Qwen2.5-3B-Instruct,24,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,1,"The Andes mountain range spans across three continents: North America, South America, and parts of Central America. Its longest section runs through South America, making it the longest continental mountain range in the world.",False,False,Qwen/Qwen2.5-3B-Instruct,34,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,1,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,1,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,1,"A strait is a narrow body of water that connects two larger bodies of water, often used for navigation between them. Examples include the Strait of Gibraltar connecting the Atlantic Ocean and the Mediterranean Sea, and the Strait of Hormuz linking the Persian",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.024390243902439046,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,1,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_00,geography,What is the capital of Norway?,domain_test,random,0.5,2,The capital of Norway is Oslo.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_01,geography,What is a peninsula?,domain_test,random,0.5,2,"A peninsula is a landmass that is almost entirely surrounded by water, with one or more sides connected to a larger landmass.",False,False,Qwen/Qwen2.5-3B-Instruct,22,0.0,
+geography_02,geography,On which continent is Kenya?,domain_test,random,0.5,2,Kenya is located on the continent of Africa.,False,False,Qwen/Qwen2.5-3B-Instruct,8,0.0,1.0
+geography_03,geography,What is the capital of Portugal?,domain_test,random,0.5,2,The capital of Portugal is Lisbon.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_04,geography,What is a river delta?,domain_test,random,0.5,2,"A river delta is a landform where a river deposits much of its sediment load upon entering a body of standing water, such as a lake or ocean, forming a flat lowland area with meandering streams called distributaries.",False,False,Qwen/Qwen2.5-3B-Instruct,38,0.0,
+geography_05,geography,What is the capital of Peru?,domain_test,random,0.5,2,The capital of Peru is Lima.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_06,geography,What is an archipelago?,domain_test,random,0.5,2,"An archipelago is a group of islands, often scattered over a considerable area of water. Examples include the Hawaiian Islands and the Japanese Archipelago.",False,False,Qwen/Qwen2.5-3B-Instruct,24,0.0,
+geography_07,geography,Which continent contains the Andes?,domain_test,random,0.5,2,"The Andes mountain range spans across three continents: North America, South America, and parts of Western Europe (the Scandinavian Peninsula). However, when referring to the main Andes system, it primarily covers South America.",False,False,Qwen/Qwen2.5-3B-Instruct,33,0.0,1.0
+geography_08,geography,What is the capital of Finland?,domain_test,random,0.5,2,The capital of Finland is Helsinki.,False,False,Qwen/Qwen2.5-3B-Instruct,6,0.0,1.0
+geography_09,geography,What ocean lies west of California?,domain_test,random,0.5,2,The Pacific Ocean lies west of California.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
+geography_10,geography,What is a strait?,domain_test,random,0.5,2,"A strait is a narrow body of water that connects two larger bodies of water, typically forming a passage between land masses or islands. Examples include the Strait of Gibraltar connecting the Atlantic Ocean to the Mediterranean Sea, and the Strait of Hormuz",False,False,Qwen/Qwen2.5-3B-Instruct,43,0.024390243902439046,
+geography_11,geography,What is the capital of New Zealand?,domain_test,random,0.5,2,The capital of New Zealand is Wellington.,False,False,Qwen/Qwen2.5-3B-Instruct,7,0.0,1.0
